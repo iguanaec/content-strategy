@@ -127,62 +127,6 @@ function chip(s, x, y, w, h, text, on) {
 }
 
 // ---------- 6+. Una lámina por pieza (simulación del contenido) ----------
-function pantalla(s, scr, x, y, w, h) {
-  const bg = {off: C.off, tint: C.tint, green: C.green, chat: 'EFE7DD'}[scr.bg] || C.off;
-  s.addShape(pres.ShapeType.roundRect, {x: x - 0.06, y: y - 0.06, w: w + 0.12, h: h + 0.12, rectRadius: 0.22, fill: {color: C.dark}, line: {color: C.dark, width: 0}});
-  s.addShape(pres.ShapeType.roundRect, {x, y, w, h, rectRadius: 0.16, fill: {color: bg}, line: {color: bg, width: 0}});
-  const k = w / 2.2; // escala
-  let cy = y + 0.2 * k;
-  if (scr.cabecera) {
-    s.addShape(pres.ShapeType.rect, {x: x + 0.08, y: y + 0.12, w: w - 0.16, h: 0.38 * k, fill: {color: C.green}, line: {color: C.green, width: 0}});
-    s.addText(scr.cabecera, {x: x + 0.08, y: y + 0.12, w: w - 0.16, h: 0.38 * k, fontFace: F, fontSize: 8 * k, bold: true, color: C.white, align: 'center', valign: 'middle', margin: 0, isTextBox: true});
-    cy = y + 0.65 * k;
-  }
-  if (scr.persona) {
-    const pw = w * 0.5, px = x + (w - pw) / 2, py = y + h * 0.3;
-    s.addShape(pres.ShapeType.ellipse, {x: px + pw * 0.25, y: py, w: pw * 0.5, h: pw * 0.5, fill: {color: C.green}, line: {color: C.green, width: 0}});
-    s.addShape(pres.ShapeType.roundRect, {x: px, y: py + pw * 0.55, w: pw, h: pw * 0.7, rectRadius: 0.2, fill: {color: C.green}, line: {color: C.green, width: 0}});
-    s.addText(scr.persona, {x: x, y: py + pw * 1.28, w: w, h: 0.25, fontFace: F, fontSize: 8 * k, color: C.green, bold: true, align: 'center', margin: 0, isTextBox: true});
-  }
-  const light = scr.bg === 'green';
-  if (scr.cuaderno) {
-    const bw = w * 0.52, bx = x + (w - bw) / 2, by = y + h * 0.1;
-    s.addShape(pres.ShapeType.roundRect, {x: bx, y: by, w: bw, h: bw * 1.15, rectRadius: 0.06, fill: {color: C.white}, line: {color: C.dark, width: 1.5}});
-    for (let i = 0; i < 4; i++) s.addShape(pres.ShapeType.line, {x: bx + bw * 0.15, y: by + bw * (0.3 + i * 0.2), w: bw * 0.7, h: 0, line: {color: C.line, width: 1}});
-    s.addText('🔥', {x: bx, y: by - bw * 0.35, w: bw, h: bw * 0.5, fontSize: 30 * k, align: 'center', margin: 0, isTextBox: true});
-    cy = y + h * 0.62;
-  }
-  if (scr.lineas) {
-    const top = scr.persona ? y + 0.5 * k : (scr.chat ? y + h * 0.68 : (scr.cuaderno ? y + h * 0.5 : y + h * 0.3));
-    const items = scr.lineas.map((l, i) => ({text: l.t, options: {fontSize: (l.s || 14) * k * 0.82, bold: !!l.b, color: l.c === 'green' ? C.green : l.c === 'lime' ? C.lime : l.c === 'white' ? C.white : (light ? C.white : C.dark), breakLine: i < scr.lineas.length - 1, highlight: l.hl ? C.lime : undefined, paraSpaceAfter: 3}}));
-    s.addText(items, {x: x + 0.15, y: top, w: w - 0.3, h: scr.persona ? h * 0.22 : (scr.chat ? h * 0.12 : (scr.cuaderno ? h * 0.26 : h * 0.4)), fontFace: F, align: 'center', valign: scr.persona ? 'top' : 'middle', margin: 0, isTextBox: true});
-  }
-  if (scr.chat) {
-    let by = cy + (scr.cabecera ? 0.05 : 0.1);
-    scr.chat.forEach(m => {
-      const bh = 0.34 * k + Math.ceil(m.t.length / 22) * 0.17 * k, bw = w * 0.8;
-      if (m.lado === 'nota') {
-        s.addText(m.t, {x: x + 0.1, y: by, w: w - 0.2, h: 0.3 * k, fontFace: F, fontSize: 7.5 * k, italic: true, color: C.mid, align: 'center', margin: 0, isTextBox: true}); by += 0.4 * k; return;
-      }
-      const out = m.lado === 'out';
-      s.addShape(pres.ShapeType.roundRect, {x: out ? x + w - bw - 0.1 : x + 0.1, y: by, w: bw, h: bh, rectRadius: 0.1, fill: {color: out ? 'DCF8C6' : C.white}, line: {color: out ? 'DCF8C6' : C.white, width: 0}});
-      s.addText(m.t, {x: (out ? x + w - bw - 0.1 : x + 0.1) + 0.08, y: by, w: bw - 0.16, h: bh, fontFace: F, fontSize: 8.5 * k, color: C.dark, valign: 'middle', margin: 0, isTextBox: true});
-      by += bh + 0.1 * k;
-    });
-  }
-  if (scr.sub) {
-    s.addShape(pres.ShapeType.roundRect, {x: x + 0.12, y: y + h * 0.78, w: w - 0.24, h: h * 0.16, rectRadius: 0.08, fill: {color: C.dark, transparency: 15}, line: {color: C.dark, width: 0}});
-    s.addText(scr.sub.map((t, i) => ({text: t, options: {breakLine: i < scr.sub.length - 1}})), {x: x + 0.12, y: y + h * 0.78, w: w - 0.24, h: h * 0.16, fontFace: F, fontSize: 8 * k, bold: true, color: C.white, align: 'center', valign: 'middle', margin: 0, isTextBox: true});
-  }
-  if (scr.pill) {
-    const pw = w * 0.8, ph = 0.34 * k;
-    s.addShape(pres.ShapeType.roundRect, {x: x + (w - pw) / 2, y: y + h * 0.8, w: pw, h: ph, rectRadius: ph / 2, fill: {color: C.dark}, line: {color: C.dark, width: 0}});
-    s.addText(scr.pill, {x: x + (w - pw) / 2, y: y + h * 0.8, w: pw, h: ph, fontFace: F, fontSize: 8.5 * k, bold: true, color: C.lime, align: 'center', valign: 'middle', margin: 0, isTextBox: true});
-  }
-  s.addText(DATA.marca.handle, {x, y: y + h - 0.3 * k, w, h: 0.22 * k, fontFace: F, fontSize: 6.5 * k, color: light ? C.lime : C.mid, align: 'center', margin: 0, isTextBox: true});
-  s.addText(scr.tag, {x, y: y + h + 0.12, w, h: 0.25, fontFace: F, fontSize: 9, bold: true, color: C.green, align: 'center', margin: 0, isTextBox: true});
-}
-
 DATA.piezas.forEach(p => {
   const s = pres.addSlide(); s.background = {color: C.off};
   s.addShape(pres.ShapeType.rect, {x: 0, y: 0, w: 0.18, h: H, fill: {color: C.green}, line: {color: C.green, width: 0}});
@@ -208,11 +152,18 @@ DATA.piezas.forEach(p => {
     {text: 'CTA: ', options: {bold: true, fontSize: 11, color: C.dark}}, {text: p.cta, options: {fontSize: 11, color: C.dark, breakLine: true}},
     {text: 'PAUTA: ', options: {bold: true, fontSize: 11, color: C.dark}}, {text: p.pauta, options: {fontSize: 11, color: C.dark}}
   ], {x: 0.7, y: 3.38, w: 4.7, h: 2.85, fontFace: F, valign: 'top', margin: 0, isTextBox: true});
-  // derecha: simulación
-  const n = p.pantallas.length, big = !!p.pantallas[0].grande;
-  const cw = big ? 2.7 : 2.2, ch = big ? 4.8 : 3.91, gap = 0.3, total = n * cw + (n - 1) * gap, x0 = 5.9 + (W - 0.55 - 5.9 - total) / 2;
-  p.pantallas.forEach((scr, i) => pantalla(s, scr, x0 + i * (cw + gap), big ? 1.15 : 1.5, cw, ch));
-  if (!big) s.addText('Simulación del contenido', {x: 5.9, y: 6.0, w: W - 6.45, h: 0.3, fontFace: F, fontSize: 10, color: C.mid, italic: true, align: 'center', margin: 0, isTextBox: true});
+  // derecha: script sugerido
+  s.addShape(pres.ShapeType.roundRect, {x: 5.9, y: 1.0, w: W - 0.55 - 5.9, h: 5.35, rectRadius: 0.12, fill: {color: C.white}, line: {color: C.line, width: 1}});
+  const runs = [{text: 'SCRIPT SUGERIDO', options: {bold: true, color: C.green, fontSize: 10, breakLine: true, paraSpaceAfter: 6}}];
+  p.guion.filas.forEach(f => {
+    runs.push({text: f.tag, options: {bold: true, color: C.green, fontSize: 11, breakLine: true}});
+    if (f.voz) runs.push({text: `Voz: ${f.voz}`, options: {color: C.dark, fontSize: 13.5, breakLine: true}});
+    if (f.pantalla) runs.push({text: `En pantalla: ${f.pantalla}`, options: {color: C.dark, fontSize: 13.5, bold: !f.voz, breakLine: true}});
+    if (f.accion) runs.push({text: f.accion, options: {color: C.mid, fontSize: 12, italic: true, breakLine: true}});
+    runs[runs.length - 1].options.paraSpaceAfter = 7;
+  });
+  runs.push({text: p.guion.nota, options: {color: C.mid, fontSize: 10.5, italic: true}});
+  s.addText(runs, {x: 6.15, y: 1.15, w: W - 0.55 - 5.9 - 0.5, h: 5.05, fontFace: F, valign: 'top', margin: 0, isTextBox: true});
   // pie
   s.addShape(pres.ShapeType.roundRect, {x: 0.55, y: 6.55, w: 5.0, h: 0.5, rectRadius: 0.1, fill: {color: C.white}, line: {color: C.line, width: 1}});
   s.addText([{text: 'LINK: ', options: {bold: true, color: C.dark}}, {text: DATA.marca.whatsapp, options: {color: C.green, hyperlink: {url: DATA.marca.whatsapp}}}], {x: 0.7, y: 6.55, w: 4.8, h: 0.5, fontFace: F, fontSize: 10, valign: 'middle', margin: 0, isTextBox: true});
