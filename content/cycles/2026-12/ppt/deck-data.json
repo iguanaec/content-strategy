@@ -1,0 +1,108 @@
+{
+  "marca": {"nombre": "Iguana", "handle": "@iguana.ec", "mes": "Diciembre 2026", "campana": "Año nuevo, agenda nueva", "whatsapp": "https://wa.me/593959420676"},
+  "objetivo": "Explicar, con personas y situaciones reales, qué hace Iguana: contesta tus mensajes, agenda la cita y te deja el WhatsApp en orden. Pasar de que nos conozcan a que pidan una demo.",
+  "audiencia": [
+    "Quién: dueños y dueñas de micronegocios por citas en Ecuador (belleza, salud, mascotas, bienestar, servicios técnicos, clases, eventos). Atienden solos desde su WhatsApp.",
+    "Necesitan: contestar rápido sin dejar de atender, no perder citas, descansar en fechas de mucho movimiento.",
+    "Dolores: mensajes sin responder, citas anotadas en un cuaderno, clientes que escriben de noche y se van con otro."
+  ],
+  "cajas": [
+    {"titulo": "Oferta", "items": ["Demo gratis por WhatsApp", "Sin precios por ahora", "Meta: 15 demos en el mes"]},
+    {"titulo": "Producto", "items": ["Contesta al instante", "Agenda la cita por ti", "Sigue siendo tu WhatsApp, sin instalar nada"]},
+    {"titulo": "Fechas y tendencias", "items": ["Navidad 24-25 y décimo tercer sueldo", "Año Viejo 31/dic: quemar el cuaderno", "Reels y humor de vida cotidiana ecuatoriana"]},
+    {"titulo": "Pauta", "items": ["$20 en boost manual", "$10 al mejor reel de awareness", "$10 al reel del CEO a mensajes de WhatsApp"]}
+  ],
+  "etapas": [
+    {"id": "awareness-problema", "nombre": "Awareness · Problema", "objetivo": "Que se reconozcan en la situación", "mensaje": "En diciembre te escriben más y alguien tiene que contestar", "metrica": "Alcance y guardados"},
+    {"id": "awareness-humano", "nombre": "Awareness · Humano", "objetivo": "Mostrar la cara detrás de la marca", "mensaje": "Todos hemos dicho «ya le contesto». No estás solo", "metrica": "Compartidos y seguidores nuevos"},
+    {"id": "consideracion", "nombre": "Consideración · Qué hace Iguana", "objetivo": "Explicar paso a paso qué hace", "mensaje": "Contesta, agenda y te deja descansar", "metrica": "Vistas completas y visitas al perfil"},
+    {"id": "conversion", "nombre": "Conversión · Demo", "objetivo": "Pedir la demo gratis", "mensaje": "Entra al año nuevo con la agenda en orden", "metrica": "Mensajes a WhatsApp"}
+  ],
+  "pasos": ["Contesta al instante", "Agenda la cita", "Tú descansas"],
+  "feriados": [
+    {"fecha": "2026-12-24", "texto": "Navidad"},
+    {"fecha": "2026-12-25", "texto": "Navidad"},
+    {"fecha": "2026-12-31", "texto": "Año Viejo"}
+  ],
+  "piezas": [
+    {
+      "n": 1, "nombre": "Los mensajes de diciembre que se quedan sin respuesta", "corto": "Mensajes sin respuesta",
+      "fecha": "2026-12-02", "hora": "19:00", "formato": "Carrusel", "tipo": "Post · 6 slides", "canales": ["FB", "IG"],
+      "etapa": "awareness-problema", "calendario": "Carrusel",
+      "caption": "En diciembre te escriben más: citas para antes de Navidad, horarios, «¿atienden el 24?». Y quien atiende el negocio está con las manos ocupadas. ¿Te suena? Cuéntanos en comentarios qué es lo que más te preguntan por WhatsApp. 🦎",
+      "hashtags": "#NegociosEcuador #EmprendedoresEcuador #WhatsAppBusiness #AtencionAlCliente",
+      "cta": "Agenda tu demo gratis por WhatsApp (link en bio)",
+      "pauta": "$0 · orgánico",
+      "produccion": "Fotos de la sesión del 20/nov + diseño en Canva",
+      "pantallas": [
+        {"tag": "Slide 1", "bg": "off", "lineas": [{"t": "En diciembre", "s": 20}, {"t": "te escriben más.", "s": 20}, {"t": "¿Quién contesta?", "s": 22, "b": true, "c": "green", "hl": true}]},
+        {"tag": "Slide 3 · veterinaria", "bg": "off", "chat": [{"lado": "in", "t": "Hola, ¿atienden el 24?"}, {"lado": "in", "t": "Es para mi perrita 🐶"}, {"lado": "nota", "t": "Sin respuesta · 3 h"}]},
+        {"tag": "Slide 6 · cierre", "bg": "off", "lineas": [{"t": "El que contesta primero se queda con la cita.", "s": 16, "b": true}], "pill": "Agenda tu demo gratis"}
+      ]
+    },
+    {
+      "n": 2, "nombre": "Lo que dicen los dueños de negocio cuando les preguntas por su WhatsApp", "corto": "Frases del WhatsApp",
+      "fecha": "2026-12-08", "hora": "12:30", "formato": "Reel", "tipo": "Reel humor a cámara · ≤ 20 s", "canales": ["FB", "IG"],
+      "etapa": "awareness-humano", "calendario": "Reel",
+      "caption": "Todos lo hemos dicho alguna vez. Detrás de cada negocio hay una persona atendiendo todo a la vez, y el WhatsApp es lo primero que se queda para después. ¿Cuál frase es la tuya? 👇",
+      "hashtags": "#NegociosEcuador #EmprendedoresEcuador #HumorEcuador",
+      "cta": "Sígueme: estamos construyendo algo para esto",
+      "pauta": "$10 si es el mejor reel orgánico (alcance, Quito + Guayaquil)",
+      "produccion": "Una toma a cámara, la persona de marketing interpreta un personaje (no son clientes reales)",
+      "pantallas": [
+        {"tag": "0-2 s", "bg": "tint", "persona": "A cámara", "lineas": [{"t": "Cosas que se dicen sobre el WhatsApp del negocio:", "s": 13, "b": true}]},
+        {"tag": "3-14 s", "bg": "tint", "persona": "A cámara", "sub": ["«Yo le contesto después»", "«Lo tengo anotado en el cuaderno»"]},
+        {"tag": "Final", "bg": "green", "lineas": [{"t": "Si te sonaste, no estás solo.", "s": 15, "b": true, "c": "white"}, {"t": "Estamos construyendo algo para eso.", "s": 12, "c": "lime"}]}
+      ]
+    },
+    {
+      "n": 3, "nombre": "Mensajes a las 11 pm del 23 de diciembre… y alguien contesta", "corto": "Mensajes a las 11 pm",
+      "fecha": "2026-12-14", "hora": "19:30", "formato": "Reel", "tipo": "Reel de pantalla · ~15 s", "canales": ["FB", "IG"],
+      "etapa": "consideracion", "calendario": "Reel",
+      "caption": "Así se ve un mensaje de última hora cuando Iguana atiende tu WhatsApp: responde al instante, ofrece los horarios libres y deja la cita agendada. Tú ya estabas descansando. ¿Quieres verlo con tu negocio? Escríbenos «demo» por WhatsApp (link en bio).",
+      "hashtags": "#NegociosEcuador #WhatsAppBusiness #AgendaDeCitas #IA",
+      "cta": "Escríbenos «demo» por WhatsApp",
+      "pauta": "$0 · candidato a boost si lidera en alcance",
+      "produccion": "Grabación de pantalla con mensajes simulados (datos ficticios)",
+      "pantallas": [
+        {"tag": "0-3 s", "bg": "chat", "cabecera": "23 de diciembre · 11:04 pm", "chat": [{"lado": "in", "t": "Hola, ¿tienen cupo mañana?"}]},
+        {"tag": "4-9 s", "bg": "chat", "cabecera": "Responde en segundos", "chat": [{"lado": "in", "t": "Hola, ¿tienen cupo mañana?"}, {"lado": "out", "t": "¡Hola! Mañana tengo 10:00 y 15:30. ¿Cuál te sirve?"}, {"lado": "in", "t": "10:00"}]},
+        {"tag": "10-15 s", "bg": "chat", "cabecera": "Agendado", "chat": [{"lado": "out", "t": "Listo, quedaste agendado para mañana a las 10:00 ✅"}], "lineas": [{"t": "Tú ya estabas durmiendo.", "s": 13, "b": true, "c": "green"}]}
+      ]
+    },
+    {
+      "n": 4, "nombre": "Qué hace Iguana en 20 segundos", "corto": "Iguana en 20 segundos",
+      "fecha": "2026-12-21", "hora": "19:00", "formato": "Reel", "tipo": "Reel del CEO · ≤ 22 s", "canales": ["FB", "IG"],
+      "etapa": "consideracion", "calendario": "Reel",
+      "caption": "Yo construyo Iguana y esto es lo que hace: responde a tus clientes por WhatsApp, agenda la cita y te deja el día ordenado. Sin instalar nada nuevo. Agenda tu demo gratis: toca el link en la bio.",
+      "hashtags": "#Iguana #NegociosEcuador #WhatsAppBusiness #Emprendedores",
+      "cta": "Agenda tu demo gratis por WhatsApp",
+      "pauta": "$10 boost manual · objetivo mensajes a WhatsApp · Quito + Guayaquil",
+      "produccion": "3 intentos del CEO grabados el 20/nov + inserto corto de pantalla",
+      "pantallas": [
+        {"tag": "0-3 s", "bg": "tint", "persona": "CEO a cámara", "lineas": [{"t": "Qué hace Iguana en 20 segundos", "s": 13, "b": true}]},
+        {"tag": "4-16 s", "bg": "tint", "persona": "CEO + pantalla", "sub": ["Contesta tus mensajes", "Agenda la cita", "Tú sigues atendiendo"]},
+        {"tag": "17-22 s", "bg": "off", "lineas": [{"t": "Agenda tu demo gratis", "s": 16, "b": true}, {"t": "link en la bio", "s": 12, "c": "green"}], "pill": "Escríbenos «demo»"}
+      ]
+    },
+    {
+      "n": 5, "nombre": "Quema el cuaderno de citas en el Año Viejo", "corto": "Quema el cuaderno",
+      "fecha": "2026-12-30", "hora": "19:00", "formato": "Estático", "tipo": "Post estático", "canales": ["FB", "IG"],
+      "etapa": "conversion", "calendario": "Estático",
+      "caption": "En el Año Viejo se quema lo que no queremos llevar al año que viene. ¿Y si el cuaderno de citas, los mensajes sin contestar y los «ya le aviso» se quedan también en 2026? Escríbenos «demo» por WhatsApp y vemos cómo agendar tu enero sin perder citas. 🔥📅",
+      "hashtags": "#AñoViejo #NegociosEcuador #AgendaNueva #WhatsAppBusiness",
+      "cta": "Escríbenos «demo» por WhatsApp",
+      "pauta": "$0 · orgánico",
+      "produccion": "Foto del cuaderno de citas (sesión del 20/nov) + diseño en Canva",
+      "pantallas": [
+        {"tag": "Post", "bg": "off", "grande": true, "cuaderno": true, "lineas": [{"t": "Este año el cuaderno se queda en 2026.", "s": 17, "b": true}, {"t": "Agenda nueva en enero.", "s": 14, "c": "green"}], "pill": "Agenda tu demo gratis"}
+      ]
+    }
+  ],
+  "pendientes": [
+    "Confirmar qué quedó grabado en la sesión del 20/nov (CEO, humor de marketing, pantallas, fotos y cuaderno).",
+    "Definir el nombre real del CEO para el rótulo y confirmar el HEX del verde.",
+    "Revisar con el calendario oficial los feriados de Navidad y Año Viejo.",
+    "Validar los horarios con las métricas reales de cada publicación."
+  ]
+}
