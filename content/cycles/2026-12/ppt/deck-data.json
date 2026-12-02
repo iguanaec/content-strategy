@@ -102,45 +102,45 @@
    "corto": "Mensajes sin respuesta",
    "fecha": "2026-12-04",
    "hora": "19:00",
-   "formato": "Carrusel",
-   "tipo": "Post · 6 slides",
+   "formato": "Estático",
+   "tipo": "Post estático",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-problema",
-   "calendario": "Carrusel",
+   "calendario": "Estático",
    "caption": "En diciembre te escriben más: citas para antes de Navidad, horarios, «¿atienden el 24?». Y quien atiende el negocio está con las manos ocupadas. ¿Te suena? Cuéntanos en comentarios qué es lo que más te preguntan por WhatsApp. 🦎",
    "hashtags": "#NegociosEcuador #EmprendedoresEcuador #WhatsAppBusiness #AtencionAlCliente",
    "cta": "Agenda tu demo gratis por WhatsApp (link en bio)",
    "pauta": "$0 · orgánico",
-   "produccion": "Fotos de la sesión del 20/nov + diseño en Canva",
+   "produccion": "Una imagen en Canva con chats simulados (datos ficticios), sin grabación",
    "guion": {
-    "nota": "Cada slide en una vertical distinta. Fondo blanco hueso, texto gris carbón y la palabra clave en verde lima. Handle @iguana.ec abajo y centrado.",
+    "nota": "Una sola imagen, fondo blanco hueso, texto gris carbón y la palabra clave en verde lima. Los tres mensajes van como burbujas de chat apiladas. Handle @iguana.ec abajo y centrado.",
     "filas": [
      {
-      "tag": "Slide 1 · gancho",
+      "tag": "Título (arriba)",
       "pantalla": "En diciembre te escriben más. ¿Quién contesta?"
      },
      {
-      "tag": "Slide 2 · barbería",
+      "tag": "Burbuja 1 · barbería",
       "pantalla": "«¿Tienen cupo antes de Navidad?»"
      },
      {
-      "tag": "Slide 3 · veterinaria",
+      "tag": "Burbuja 2 · veterinaria",
       "pantalla": "«¿Atienden el 24?»"
      },
      {
-      "tag": "Slide 4 · consultorio",
+      "tag": "Burbuja 3 · consultorio",
       "pantalla": "«¿Me das cita para hoy?»"
      },
      {
-      "tag": "Slide 5 · mecánica",
-      "pantalla": "«¿Cuánto demora el cambio de aceite?»"
+      "tag": "Frase de cierre",
+      "pantalla": "El que contesta primero se queda con la cita."
      },
      {
-      "tag": "Slide 6 · cierre",
-      "pantalla": "Mientras atiendes a otro cliente, el que contesta primero se queda con la cita. · Agenda tu demo gratis por WhatsApp"
+      "tag": "Botón",
+      "pantalla": "Agenda tu demo gratis"
      }
     ]
    }
@@ -305,7 +305,7 @@
    "pauta": "$0 · orgánico",
    "produccion": "Foto del cuaderno de citas (sesión del 20/nov) + diseño en Canva",
    "guion": {
-    "nota": "Foto del cuaderno de citas como «monigote» del Año Viejo, con una hoja o llama de fondo. Fondo blanco hueso, texto grande y el CTA en un botón oscuro con letra lima. Opción: carrusel de 3 slides con el mismo texto.",
+    "nota": "Foto del cuaderno de citas como «monigote» del Año Viejo, con una hoja o llama de fondo. Fondo blanco hueso, texto grande y el CTA en un botón oscuro con letra lima. Carrusel de 3 slides solo si el estático no alcanza.",
     "filas": [
      {
       "tag": "Texto principal",
@@ -320,7 +320,7 @@
       "pantalla": "Agenda tu demo gratis"
      },
      {
-      "tag": "Variante carrusel (3 slides)",
+      "tag": "Variante carrusel (solo si hace falta)",
       "pantalla": "1. Quema el cuaderno de citas en el Año Viejo · 2. Y los «ya le aviso», y los mensajes sin contestar · 3. Agenda tu demo gratis · @iguana.ec"
      }
     ]

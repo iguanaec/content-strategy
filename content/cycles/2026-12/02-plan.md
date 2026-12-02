@@ -6,20 +6,20 @@
 
 | # | Nombre del contenido | Se publica | Formato | Etapa | Fecha clave |
 |---|---|---|---|---|---|
-| 1 | Los mensajes de diciembre que se quedan sin respuesta | Mié 2/dic · 19:00 | Post: carrusel narrativo (6 slides) | Awareness | Inicio de la temporada de fin de año |
+| 1 | Los mensajes de diciembre que se quedan sin respuesta | Mié 2/dic · 19:00 | Post: estático (1 imagen) | Awareness | Inicio de la temporada de fin de año |
 | 2 | Mensajes a las 11 pm del 23 de diciembre | Mar 8/dic · 12:30 | Reel POV de pantalla (~12 s) | Awareness → confianza | Cuenta regresiva a Navidad |
 | 3 | Lo que dicen los dueños de negocio cuando les preguntas por su WhatsApp | Lun 14/dic · 19:30 | Reel humor a cámara, marketing (≤ 20 s) | Confianza | Pico del décimo tercer sueldo |
 | 4 | Qué hace Iguana en 20 segundos | Lun 21/dic · 19:00 | Reel del CEO (≤ 22 s) | Consideración → demo | Última semana antes de Navidad |
-| 5 | Quema el cuaderno de citas en el Año Viejo | Mié 30/dic · 19:00 | Post: estático (o carrusel de 3 slides) | Demo (siembra de enero) | Año Viejo, 31/dic |
+| 5 | Quema el cuaderno de citas en el Año Viejo | Mié 30/dic · 19:00 | Post: estático (carrusel solo si hace falta) | Demo (siembra de enero) | Año Viejo, 31/dic |
 
 Horarios en hora Ecuador, a validar con las métricas (franjas 12:00-13:00 y 19:00-21:00). Mismo contenido en IG y FB.
 Navidad (24-25/dic): sin pieza nueva; opcional una story de saludo sin producción.
 
 ## 2. Detalle por pieza
 
-### Pieza 1 · Carrusel "Los mensajes de diciembre que se quedan sin respuesta"
+### Pieza 1 · Post estático "Los mensajes de diciembre que se quedan sin respuesta"
 - **Publica:** mié 2/dic, 19:00 · IG + FB.
-- **Idea:** 6 slides con mensajes reales-simulados de fin de año: "¿Tienen cupo para antes de Navidad?", "¿Atienden el 24?", "¿Hasta qué hora hoy?". Cada slide en una vertical distinta (barbería, veterinaria, consultorio, mecánica). Cierre: el que contesta primero se queda con la cita.
+- **Idea:** una sola imagen con tres chats apilados de fin de año: "¿Tienen cupo para antes de Navidad?", "¿Atienden el 24?", "¿Hasta qué hora hoy?". Cada chat en una vertical distinta (barbería, veterinaria, consultorio, mecánica). Cierre: el que contesta primero se queda con la cita.
 - **CTA:** "Agenda tu demo gratis por WhatsApp" (link en bio).
 - **Producción:** fotos de la sesión del 20/nov + diseño en Canva. Sin grabación.
 - **Pauta:** $0, orgánico.
