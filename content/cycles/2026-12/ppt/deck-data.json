@@ -59,7 +59,7 @@
    "id": "awareness-marca",
    "nombre": "Awareness · Marca",
    "objetivo": "Que conozcan de dónde viene el nombre Iguana",
-   "mensaje": "Adaptarse no es cambiar quién eres: es aprender a nadar",
+   "mensaje": "Adaptarse sin dejar de ser tú",
    "metrica": "Vistas completas y seguidores nuevos"
   },
   {
@@ -155,46 +155,47 @@
   },
   {
    "n": 2,
-   "nombre": "La única iguana del mundo que aprendió a nadar",
-   "corto": "La iguana que aprendió a nadar",
+   "nombre": "La iguana que se encoge para sobrevivir",
+   "corto": "La iguana que se adapta",
    "fecha": "2026-12-06",
    "hora": "12:30",
    "formato": "Reel",
-   "tipo": "Reel de marca · ≤ 22 s",
+   "tipo": "Reel de marca · ≤ 25 s",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-marca",
    "calendario": "Reel",
-   "caption": "¿Sabías que la iguana marina es la única iguana del mundo que vive en el mar? Solo existe en Galápagos, Ecuador. No dejó de ser iguana: aprendió a nadar. Así entendemos nosotros a los negocios: no hay que cambiar lo que eres, solo aprender a moverte en un entorno nuevo. Esa es la historia detrás de Iguana 🦎",
+   "caption": "Esta iguana marina de Galápagos es la única iguana que vive en el mar: bucea mucho tiempo y aprendió a comer algas bajo el agua. Y cuando la comida escasea, su cuerpo se encoge hasta un 20 % y vuelve a crecer cuando hay abundancia. No dejó de ser iguana, se adaptó. Esa es la historia detrás de Iguana 🦎 ¿Qué esperas tú?",
    "hashtags": "#Galápagos #Ecuador #Iguana #NegociosEcuador",
    "cta": "Sígueme para ver qué hace Iguana por los negocios",
    "pauta": "$0 · orgánico",
-   "produccion": "Video generado: iguana marina real en roca volcánica y bajo el agua (Galápagos), voz en off y cierre con el logo",
+   "produccion": "Video generado: iguana marina en roca volcánica y bajo el agua (Galápagos), comparación de tamaño, voz en off y cierre con el logo",
    "guion": {
-    "nota": "Dato verificado para uso interno (no va citado en pantalla): la iguana marina de Galápagos (Amblyrhynchus cristatus) es la única iguana que se alimenta en el mar, vive solo en Galápagos y elimina el exceso de sal estornudando. No usar cifras de tiempo ni profundidad de buceo: las fuentes no coinciden. Luz natural cálida, ritmo calmado: la iguana nunca salta, se desliza.",
+    "nota": "Datos internos (sin citar en pantalla): única lagartija marina; en El Niño se encoge hasta cerca de un 20 % de su largo y vuelve a crecer (Wikelski y Thom, Nature, 2000). No decir «la única que se encoge» ni dar tiempos de buceo: las fuentes no coinciden.",
     "filas": [
      {
       "tag": "0-3 s · gancho",
-      "voz": "La única iguana del mundo que aprendió a nadar.",
-      "pantalla": "La única iguana que aprendió a nadar",
-      "accion": "Iguana marina sobre roca volcánica negra, olas al fondo, primer plano de la cara."
+      "voz": "Esta iguana se encoge para sobrevivir.",
+      "pantalla": "La iguana que se encoge para sobrevivir",
+      "accion": "Primer plano de una iguana marina sobre roca volcánica negra; luz cálida, olas al fondo."
      },
      {
       "tag": "4-8 s",
-      "voz": "Vive solo en Galápagos, en Ecuador, y no dejó de ser iguana para lograrlo.",
-      "accion": "Se desliza al agua con calma; nada con el cuerpo entero."
+      "voz": "Es la única iguana que vive en el mar: bucea mucho tiempo y come algas bajo el agua.",
+      "accion": "Se desliza al agua y nada con el cuerpo entero; pasta algas en el fondo."
      },
      {
-      "tag": "9-13 s",
-      "voz": "Nada con calma, se alimenta del mar y vuelve a la roca a tomar sol.",
-      "accion": "Bajo el agua entre algas; sale y estornuda la sal al sol."
+      "tag": "9-14 s",
+      "voz": "Y cuando falta comida, se encoge hasta un 20 %. Cuando vuelve, crece otra vez.",
+      "pantalla": "−20 %  →  de vuelta a su tamaño",
+      "accion": "La misma iguana en dos planos, primero más pequeña y flaca y luego recuperada, sobre la misma roca."
      },
      {
-      "tag": "14-18 s",
-      "voz": "Tu negocio también puede aprender a nadar sin dejar de ser tuyo.",
-      "accion": "Plano de la iguana en la roca que se disuelve en un negocio en calma con el celular sobre el mostrador."
+      "tag": "15-18 s",
+      "voz": "No dejó de ser iguana. Se adaptó.",
+      "accion": "Sale del agua y se acomoda al sol; plano que se disuelve en un negocio en calma con el celular sobre el mostrador."
      },
      {
       "tag": "19-22 s · cierre",
