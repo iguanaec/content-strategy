@@ -14,7 +14,7 @@ const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y,
 const fechaLarga = p => { const d = pd(p.fecha); return `${DIAS[d.getDay()]} ${d.getDate()}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()} · ${p.hora}`; };
 const fechaCorta = p => { const d = pd(p.fecha); return `${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]} · ${p.hora}`; };
 const etapaDe = id => DATA.etapas.find(e => e.id === id);
-const ETAPA_COLOR = {'awareness-problema': 'FFE9B8', 'awareness-humano': 'FFD9C7', consideracion: C.tint, conversion: C.lime};
+const ETAPA_COLOR = {'awareness-marca': 'E3DDF5', 'awareness-problema': 'FFE9B8', 'awareness-humano': 'FFD9C7', consideracion: C.tint, conversion: C.lime};
 const mk = () => ({}); // objetos de opciones nuevos en cada llamada
 
 const pres = new pptxgen();
@@ -45,12 +45,12 @@ function chip(s, x, y, w, h, text, on) {
   s.addText('Plan de contenido', {x: 1.4, y: 3.0, w: 6.6, h: 0.9, fontFace: F, fontSize: 38, bold: true, color: C.dark, margin: 0, isTextBox: true});
   s.addShape(pres.ShapeType.rect, {x: 1.4, y: 3.95, w: 2.2, h: 0.1, fill: {color: C.lime}, line: {color: C.lime, width: 0}});
   s.addText(`${DATA.marca.mes} · ${DATA.marca.campana}`, {x: 1.4, y: 4.25, w: 6.6, h: 0.5, fontFace: F, fontSize: 16, color: C.green, bold: true, margin: 0, isTextBox: true});
-  s.addText('Posts y reels de Instagram y Facebook', {x: 1.4, y: 4.8, w: 6.6, h: 0.4, fontFace: F, fontSize: 13, color: C.mid, margin: 0, isTextBox: true});
+  s.addText(DATA.marca.portada_sub || 'Posts y reels de Instagram y Facebook', {x: 1.4, y: 4.8, w: 6.6, h: 0.4, fontFace: F, fontSize: 13, color: C.mid, margin: 0, isTextBox: true});
   s.addShape(pres.ShapeType.ellipse, {x: 9.3, y: 1.3, w: 3.4, h: 3.4, fill: {color: C.lime}, line: {color: C.lime, width: 0}});
   s.addText(String(DATA.piezas.length), {x: 9.3, y: 1.7, w: 3.4, h: 1.7, fontFace: F, fontSize: 96, bold: true, color: C.green, align: 'center', valign: 'middle', margin: 0, isTextBox: true});
   s.addText('piezas', {x: 9.3, y: 3.3, w: 3.4, h: 0.6, fontFace: F, fontSize: 20, bold: true, color: C.green, align: 'center', margin: 0, isTextBox: true});
   const r = DATA.piezas.filter(p => p.formato === 'Reel').length;
-  s.addText(`${r} reels · ${DATA.piezas.length - r} posts`, {x: 8.6, y: 5.2, w: 4.8, h: 0.5, fontFace: F, fontSize: 16, color: C.white, align: 'center', margin: 0, isTextBox: true});
+  s.addText(r === DATA.piezas.length ? `${r} reels` : `${r} reels · ${DATA.piezas.length - r} posts`, {x: 8.6, y: 5.2, w: 4.8, h: 0.5, fontFace: F, fontSize: 16, color: C.white, align: 'center', margin: 0, isTextBox: true});
   s.addText(DATA.marca.handle, {x: 8.6, y: 5.8, w: 4.8, h: 0.4, fontFace: F, fontSize: 12, color: C.lime, align: 'center', margin: 0, isTextBox: true});
 }
 
@@ -64,7 +64,7 @@ function chip(s, x, y, w, h, text, on) {
     const cell = (t, o = {}) => ({text: t, options: {fontFace: F, fontSize: 11, color: C.dark, valign: 'middle', ...o}});
     rows.push([cell(String(p.n), {bold: true, align: 'center'}), cell(p.nombre, {bold: true}), cell(fechaCorta(p)), cell(p.tipo), cell(e.nombre, {fill: {color: ETAPA_COLOR[p.etapa]}, bold: true, fontSize: 10})]);
   });
-  s.addTable(rows, {x: 0.55, y: 1.55, w: W - 1.1, colW: [0.5, 4.6, 2.35, 2.5, 2.28], rowH: [0.45, ...DATA.piezas.map(() => 0.82)], border: {type: 'solid', pt: 0.75, color: C.line}, fill: {color: C.white}});
+  s.addTable(rows, {x: 0.55, y: 1.55, w: W - 1.1, colW: [0.5, 4.6, 2.35, 2.5, 2.28], rowH: [0.45, ...DATA.piezas.map(() => 0.7)], border: {type: 'solid', pt: 0.75, color: C.line}, fill: {color: C.white}});
   s.addText(`Horarios en hora Ecuador, a validar con las métricas. Mismo contenido en Instagram y Facebook. Navidad (24-25/dic): sin pieza nueva.`, {x: 0.55, y: 6.55, w: 10.5, h: 0.4, fontFace: F, fontSize: 10, color: C.mid, margin: 0, isTextBox: true});
 }
 
@@ -154,12 +154,14 @@ DATA.piezas.forEach(p => {
   ], {x: 0.7, y: 3.38, w: 4.7, h: 2.85, fontFace: F, valign: 'top', margin: 0, isTextBox: true});
   // derecha: script sugerido
   s.addShape(pres.ShapeType.roundRect, {x: 5.9, y: 1.0, w: W - 0.55 - 5.9, h: 5.35, rectRadius: 0.12, fill: {color: C.white}, line: {color: C.line, width: 1}});
-  const runs = [{text: 'SCRIPT SUGERIDO', options: {bold: true, color: C.green, fontSize: 10, breakLine: true, paraSpaceAfter: 6}}];
+  const tot = p.guion.filas.reduce((a, f) => a + (f.voz || '').length + (f.pantalla || '').length + (f.accion || '').length, 0);
+  const fs = tot > 650 ? 11.5 : (tot > 480 ? 12.5 : 13.5), fa = fs - 1.5;
+  const runs = [{text: p.guion.titulo || 'SCRIPT SUGERIDO', options: {bold: true, color: C.green, fontSize: 10, breakLine: true, paraSpaceAfter: 6}}];
   p.guion.filas.forEach(f => {
     runs.push({text: f.tag, options: {bold: true, color: C.green, fontSize: 11, breakLine: true}});
-    if (f.voz) runs.push({text: `Voz: ${f.voz}`, options: {color: C.dark, fontSize: 13.5, breakLine: true}});
-    if (f.pantalla) runs.push({text: `En pantalla: ${f.pantalla}`, options: {color: C.dark, fontSize: 13.5, bold: !f.voz, breakLine: true}});
-    if (f.accion) runs.push({text: f.accion, options: {color: C.mid, fontSize: 12, italic: true, breakLine: true}});
+    if (f.voz) runs.push({text: `Voz: ${f.voz}`, options: {color: C.dark, fontSize: fs, breakLine: true}});
+    if (f.pantalla) runs.push({text: `En pantalla: ${f.pantalla}`, options: {color: C.dark, fontSize: fs, bold: !f.voz, breakLine: true}});
+    if (f.accion) runs.push({text: f.accion, options: {color: C.mid, fontSize: fa, italic: true, breakLine: true}});
     runs[runs.length - 1].options.paraSpaceAfter = 7;
   });
   runs.push({text: p.guion.nota, options: {color: C.mid, fontSize: 10.5, italic: true}});
@@ -178,9 +180,9 @@ DATA.piezas.forEach(p => {
   const cell = (t, o = {}) => ({text: t, options: {fontFace: F, fontSize: 10, color: C.dark, valign: 'middle', ...o}});
   const rows = [[hd('#'), hd('Contenido'), hd('Producción'), hd('Pauta'), hd('Métrica a revisar a las 48 h')]];
   DATA.piezas.forEach(p => rows.push([cell(String(p.n), {bold: true, align: 'center'}), cell(p.corto, {bold: true}), cell(p.produccion), cell(p.pauta), cell(etapaDe(p.etapa).metrica)]));
-  s.addTable(rows, {x: 0.55, y: 1.5, w: W - 1.1, colW: [0.5, 2.3, 4.3, 3.0, 2.13], rowH: [0.4, ...DATA.piezas.map(() => 0.62)], border: {type: 'solid', pt: 0.75, color: C.line}, fill: {color: C.white}});
-  s.addText('Pendientes', {x: 0.55, y: 5.2, w: 5, h: 0.3, fontFace: F, fontSize: 12, bold: true, color: C.green, margin: 0, isTextBox: true});
-  s.addText(DATA.pendientes.map((t, i) => ({text: t, options: {bullet: true, breakLine: i < DATA.pendientes.length - 1, paraSpaceAfter: 3}})), {x: 0.55, y: 5.55, w: W - 1.1, h: 1.5, fontFace: F, fontSize: 10.5, color: C.dark, margin: 0, valign: 'top', isTextBox: true});
+  s.addTable(rows, {x: 0.55, y: 1.5, w: W - 1.1, colW: [0.5, 2.3, 4.3, 3.0, 2.13], rowH: [0.4, ...DATA.piezas.map(() => 0.55)], border: {type: 'solid', pt: 0.75, color: C.line}, fill: {color: C.white}});
+  s.addText('Pendientes', {x: 0.55, y: 5.35, w: 5, h: 0.3, fontFace: F, fontSize: 12, bold: true, color: C.green, margin: 0, isTextBox: true});
+  s.addText(DATA.pendientes.map((t, i) => ({text: t, options: {bullet: true, breakLine: i < DATA.pendientes.length - 1, paraSpaceAfter: 3}})), {x: 0.55, y: 5.7, w: W - 1.1, h: 1.4, fontFace: F, fontSize: 10.5, color: C.dark, margin: 0, valign: 'top', isTextBox: true});
 }
 
 pres.writeFile({fileName: OUT}).then(f => console.log('listo:', f));
