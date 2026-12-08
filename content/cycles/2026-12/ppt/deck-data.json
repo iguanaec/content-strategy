@@ -7,7 +7,7 @@
   "whatsapp": "https://wa.me/593959420676",
   "portada_sub": "Posts y reels de Instagram y Facebook"
  },
- "objetivo": "Explicar, con personas y situaciones reales, qué hace Iguana y de dónde viene su nombre: contesta tus mensajes, agenda la cita y te deja el WhatsApp en orden. Pasar de que nos conozcan a que pidan una demo.",
+ "objetivo": "Mostrar, con personas reales y situaciones cotidianas, que Iguana es una IA que se encarga de lo repetitivo del negocio en WhatsApp para devolverte tiempo. Pasar de que nos conozcan a que pidan una demo.",
  "audiencia": [
   "Quién: dueños y dueñas de micronegocios por citas en Ecuador (belleza, salud, mascotas, bienestar, servicios técnicos, clases, eventos). Atienden solos desde su WhatsApp.",
   "Necesitan: contestar rápido sin dejar de atender, no perder citas, descansar en fechas de mucho movimiento.",
@@ -25,9 +25,9 @@
   {
    "titulo": "Producto",
    "items": [
-    "Contesta al instante",
-    "Agenda la cita por ti",
-    "Sigue siendo tu WhatsApp, sin instalar nada"
+    "Una IA que trabaja en tu WhatsApp",
+    "Se encarga de lo repetitivo",
+    "Te devuelve tiempo para lo importante"
    ]
   },
   {
@@ -35,15 +35,15 @@
    "items": [
     "Navidad 24-25 y décimo tercer sueldo",
     "Año Viejo 31/dic: quemar el cuaderno",
-    "Historias del equipo y motion que explica"
+    "Reels reales con el equipo"
    ]
   },
   {
    "titulo": "Pauta",
    "items": [
     "$20 en boost manual",
-    "$10 al reel de la historia (alcance)",
-    "$10 al reel de Iguana en motion (mensajes de WhatsApp)"
+    "$10 al reel de lo repetitivo (alcance)",
+    "$10 al reel del equipo (mensajes de WhatsApp)"
    ]
   }
  ],
@@ -57,17 +57,17 @@
   },
   {
    "id": "awareness-marca",
-   "nombre": "Awareness · Historia",
-   "objetivo": "Que conozcan la historia detrás del nombre y a quien está detrás",
-   "mensaje": "Adaptarse no es dejar de ser tú",
-   "metrica": "Alcance y seguidores nuevos"
+   "nombre": "Awareness · Humano",
+   "objetivo": "Que se reconozcan en lo repetitivo de su día",
+   "mensaje": "Lo repetitivo lo hace la IA; tú haces lo importante",
+   "metrica": "Alcance y compartidos"
   },
   {
    "id": "consideracion",
    "nombre": "Consideración · Qué hace Iguana",
-   "objetivo": "Explicar paso a paso qué hace",
-   "mensaje": "Contesta, agenda y te deja descansar",
-   "metrica": "Vistas completas y visitas al perfil"
+   "objetivo": "Mostrar para qué sirve Iguana: devolver tiempo",
+   "mensaje": "Una IA que se encarga de lo repetitivo en tu WhatsApp",
+   "metrica": "Visitas al perfil y mensajes a WhatsApp"
   },
   {
    "id": "conversion",
@@ -78,9 +78,9 @@
   }
  ],
  "pasos": [
-  "Contesta al instante",
-  "Agenda la cita",
-  "Tú descansas"
+  "Contesta lo repetitivo",
+  "Te devuelve tiempo",
+  "Tú haces lo importante"
  ],
  "feriados": [
   {
@@ -141,103 +141,111 @@
   },
   {
    "n": 2,
-   "nombre": "Por qué nos llamamos Iguana: la que se encoge para sobrevivir",
-   "corto": "La historia de la iguana",
+   "nombre": "Lo repetitivo de tu negocio, que lo haga la IA",
+   "corto": "Lo repetitivo que hace la IA",
    "fecha": "2026-12-10",
    "hora": "12:30",
    "formato": "Reel",
-   "tipo": "Reel a cámara · una persona del equipo · ≤ 25 s",
+   "tipo": "Reel real · una persona del equipo · ≤ 25 s",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-marca",
    "calendario": "Reel",
-   "caption": "Esta iguana marina de Galápagos es la única iguana que vive en el mar: bucea mucho tiempo y aprendió a comer algas bajo el agua. Y cuando la comida escasea, su cuerpo se encoge hasta un 20 % y vuelve a crecer cuando hay abundancia. Por eso nos llamamos Iguana: adaptarse no es dejar de ser tú 🦎 ¿Qué esperas tú?",
-   "hashtags": "#Galápagos #Ecuador #Iguana #NegociosEcuador",
-   "cta": "Sígueme para ver qué hace Iguana por los negocios",
+   "caption": "Contestar lo mismo veinte veces, anotar todo en el cuaderno, acordarte de avisar a cada cliente, responder a las once de la noche. Es trabajo repetitivo y no tendrías que hacerlo tú. Iguana es una IA que trabaja en tu WhatsApp para que tú hagas lo importante 🦎 ¿Cuál de las cuatro te toca a ti?",
+   "hashtags": "#NegociosEcuador #EmprendedoresEcuador #IA #WhatsAppBusiness",
+   "cta": "Sígueme y pide tu demo gratis (link en la bio)",
    "pauta": "$10 boost manual · objetivo alcance · Quito + Guayaquil",
-   "produccion": "Una toma vertical de una persona del equipo a cámara (luz natural, ~25 s) + 3-4 clips o fotos de iguana marina con licencia libre; edición en CapCut con subtítulos pequeños",
+   "produccion": "Una persona del equipo a cámara en un mostrador real; cortes rápidos, luz natural y subtítulos pequeños (sin motion graphics)",
    "guion": {
-    "nota": "Quien cuenta lo hace como una historia, sin leer: tono cercano y con curiosidad. Datos internos (no se citan en pantalla): la iguana marina es la única lagartija marina; en El Niño se encoge hasta cerca de un 20 % de su largo y vuelve a crecer (Wikelski y Thom, Nature, 2000). No decir «la única que se encoge» ni dar tiempos de buceo: las fuentes no coinciden. Usar solo imágenes con licencia libre; si la licencia pide crédito, va en el caption.",
+    "nota": "Todo real, sin animaciones: una persona hablando a cámara y objetos reales. Tono de humor cercano, como contándole a un amigo. Los cuatro ejemplos son de tareas distintas (no solo citas). Antes de grabar, confirmar con el equipo qué tareas hace hoy Iguana para no prometer de más.",
     "filas": [
      {
       "tag": "0-3 s · gancho",
-      "voz": "Esta iguana se encoge para sobrevivir.",
-      "pantalla": "La iguana que se encoge para sobrevivir",
-      "accion": "A cámara, con un clip de la iguana marina sobre roca volcánica de fondo."
+      "voz": "Cosas que hago a mano en mi negocio. A ver si te suenan.",
+      "pantalla": "Cosas que haces a mano en tu negocio",
+      "accion": "A cámara, detrás de un mostrador o escritorio, con el celular en la mano."
      },
      {
-      "tag": "4-9 s",
-      "voz": "Vive en Galápagos, en Ecuador. Es la única iguana que vive en el mar: bucea mucho tiempo y come algas bajo el agua.",
-      "accion": "Clips: iguana en la roca, nadando y comiendo bajo el agua."
+      "tag": "4-8 s",
+      "voz": "Uno: contestar la misma pregunta veinte veces. «¿Dónde están? ¿Hasta qué hora atienden?»",
+      "accion": "Mira el celular con cara de cansancio y teclea rápido."
      },
      {
-      "tag": "10-15 s",
-      "voz": "Y cuando la comida escasea, su cuerpo se encoge hasta un 20 %. Cuando hay abundancia, vuelve a crecer.",
-      "pantalla": "−20 %  →  de vuelta a su tamaño",
-      "accion": "A cámara; el texto aparece junto a la imagen de la iguana."
+      "tag": "9-12 s",
+      "voz": "Dos: anotar pedidos y citas en el cuaderno, y después no entender mi letra.",
+      "accion": "Muestra el cuaderno lleno de tachones."
      },
      {
-      "tag": "16-20 s",
-      "voz": "Por eso nos llamamos Iguana: adaptarse no es dejar de ser tú.",
-      "accion": "Plano a cámara, sonríe."
+      "tag": "13-16 s",
+      "voz": "Tres: acordarme de avisar y dar seguimiento a cada cliente.",
+      "accion": "Se llena el escritorio de notas adhesivas."
      },
      {
-      "tag": "21-24 s · cierre",
-      "voz": "La iguana se adaptó. ¿Qué esperas tú?",
-      "pantalla": "La iguana se adaptó. ¿Qué esperas tú? · logo Iguana · @iguana.ec"
+      "tag": "17-19 s",
+      "voz": "Cuatro: contestar a las once de la noche.",
+      "accion": "Corte a la misma persona de noche, con una lámpara y el celular iluminándole la cara."
+     },
+     {
+      "tag": "20-24 s · cierre",
+      "voz": "Todo eso es repetitivo. Para eso hicimos Iguana: una IA que trabaja en tu WhatsApp, para que tú hagas lo importante.",
+      "pantalla": "Iguana · la IA que trabaja en tu WhatsApp"
      }
     ]
    }
   },
   {
    "n": 3,
-   "nombre": "Qué hace Iguana en 20 segundos",
-   "corto": "Iguana en 20 segundos",
+   "nombre": "Si una IA se encargara de lo repetitivo, ¿qué harías con ese tiempo?",
+   "corto": "¿Qué harías con ese tiempo?",
    "fecha": "2026-12-17",
    "hora": "19:00",
    "formato": "Reel",
-   "tipo": "Reel en motion · voz de una persona del equipo · ≤ 20 s",
+   "tipo": "Reel real · equipo a cámara · ≤ 25 s",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "consideracion",
    "calendario": "Reel",
-   "caption": "Son las 11 de la noche y alguien te pregunta por un cupo para mañana. Iguana contesta por ti, ofrece los horarios libres y deja la cita agendada, desde tu mismo WhatsApp. Tú descansas. ¿Quieres verlo con tu negocio? Agenda tu demo gratis: toca el link en la bio.",
-   "hashtags": "#Iguana #NegociosEcuador #WhatsAppBusiness #AgendaDeCitas",
+   "caption": "Le preguntamos al equipo qué haría con el tiempo que le devuelve una IA: cenar en familia, salir a correr, dormir toda la noche. Eso buscamos con Iguana: que lo repetitivo de tu negocio lo haga una IA en tu WhatsApp y tú tengas tiempo para lo que importa 🦎 Agenda tu demo gratis: link en la bio.",
+   "hashtags": "#Iguana #NegociosEcuador #IA #EmprendedoresEcuador",
    "cta": "Agenda tu demo gratis por WhatsApp",
    "pauta": "$10 boost manual · objetivo mensajes a WhatsApp · Quito + Guayaquil",
-   "produccion": "Animación de chat en Canva o CapCut con datos ficticios + voz en off de una persona del equipo (un solo audio)",
+   "produccion": "Cuatro tomas verticales cortas de personas del equipo, más una del CEO; luz natural y subtítulos pequeños, sin motion graphics",
    "guion": {
-    "nota": "Motion limpio: fondo blanco hueso, burbujas de chat que aparecen una a una, palabra clave en verde lima. Sonido suave de notificación en cada mensaje. Solo se promete responder y agendar.",
+    "nota": "Todo real: cada persona responde a cámara, en su propio lugar (casa, calle, cocina). Respuestas cortas y sinceras; pueden decir lo suyo con sus palabras. El tema es el tiempo que devuelve la IA, no solo agendar citas.",
     "filas": [
      {
       "tag": "0-3 s · gancho",
-      "voz": "Son las once de la noche y alguien te pregunta por un cupo.",
-      "pantalla": "23 de diciembre · 11:04 pm",
-      "accion": "Entra la burbuja del cliente: «Hola, ¿tienen cupo mañana?»"
+      "voz": "Voz en off: Si una IA se encargara de lo repetitivo de tu negocio, ¿qué harías con ese tiempo?",
+      "pantalla": "¿Qué harías con ese tiempo?",
+      "accion": "Primer plano de un celular que se apaga sobre la mesa."
      },
      {
-      "tag": "4-9 s",
-      "voz": "Iguana contesta por ti, en segundos, con los horarios libres.",
-      "pantalla": "Responde en segundos",
-      "accion": "Iguana: «¡Hola! Mañana tengo 10:00 y 15:30. ¿Cuál te sirve?» · Cliente: «10:00»"
+      "tag": "4-8 s",
+      "voz": "Persona 1: Llegar a cenar con mi familia.",
+      "accion": "A cámara, en su cocina o comedor."
      },
      {
-      "tag": "10-14 s",
-      "voz": "Y la cita queda agendada, sin que toques el celular.",
-      "accion": "Iguana: «Listo, quedaste agendado para mañana a las 10:00 ✅»"
+      "tag": "9-12 s",
+      "voz": "Persona 2: Salir a correr sin el celular en la mano.",
+      "accion": "A cámara, en la calle o un parque."
      },
      {
-      "tag": "15-17 s",
-      "voz": "Mientras tú descansas.",
-      "pantalla": "Contesta · Agenda · Tú descansas"
+      "tag": "13-16 s",
+      "voz": "Persona 3: Dormir toda la noche, por fin.",
+      "accion": "A cámara, en pijama o con una taza de café."
      },
      {
-      "tag": "18-20 s · cierre",
-      "voz": "Agenda tu demo gratis en el link de nuestra bio.",
+      "tag": "17-20 s",
+      "voz": "Persona 4: Pensar cómo hacer crecer lo mío, que para eso empecé.",
+      "accion": "A cámara, en un escritorio."
+     },
+     {
+      "tag": "21-25 s · cierre",
+      "voz": "CEO: Eso es Iguana: una IA que se encarga de lo repetitivo en tu WhatsApp. Agenda tu demo gratis.",
       "pantalla": "Agenda tu demo gratis · link en bio"
      }
     ]
@@ -286,9 +294,9 @@
   }
  ],
  "pendientes": [
-  "Elegir quién del equipo cuenta la historia de la iguana y grabar una toma vertical.",
-  "Conseguir 3-4 clips o fotos de iguana marina con licencia libre.",
-  "Armar el chat en Canva o CapCut y grabar la voz en off del reel de motion.",
+  "Confirmar con el equipo qué tareas hace hoy Iguana, para no prometer de más en los reels.",
+  "Elegir quién del equipo protagoniza el reel del 10/dic y quiénes responden en el del 17/dic.",
+  "Grabar con luz natural y en lugares reales; editar en CapCut con subtítulos pequeños.",
   "Confirmar el HEX del verde y revisar los feriados de Navidad y Año Viejo.",
   "Validar los horarios con las métricas reales de cada publicación."
  ]

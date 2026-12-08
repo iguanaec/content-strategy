@@ -159,7 +159,7 @@ DATA.piezas.forEach(p => {
   const runs = [{text: p.guion.titulo || 'SCRIPT SUGERIDO', options: {bold: true, color: C.green, fontSize: 10, breakLine: true, paraSpaceAfter: 6}}];
   p.guion.filas.forEach(f => {
     runs.push({text: f.tag, options: {bold: true, color: C.green, fontSize: 11, breakLine: true}});
-    if (f.voz) runs.push({text: `Voz: ${f.voz}`, options: {color: C.dark, fontSize: fs, breakLine: true}});
+    if (f.voz) runs.push({text: (/^(Voz|Persona|CEO)/.test(f.voz) ? f.voz : `Voz: ${f.voz}`), options: {color: C.dark, fontSize: fs, breakLine: true}});
     if (f.pantalla) runs.push({text: `En pantalla: ${f.pantalla}`, options: {color: C.dark, fontSize: fs, bold: !f.voz, breakLine: true}});
     if (f.accion) runs.push({text: f.accion, options: {color: C.mid, fontSize: fa, italic: true, breakLine: true}});
     runs[runs.length - 1].options.paraSpaceAfter = 7;
