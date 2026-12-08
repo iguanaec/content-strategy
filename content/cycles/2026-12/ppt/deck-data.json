@@ -99,49 +99,43 @@
  "piezas": [
   {
    "n": 1,
-   "nombre": "Los mensajes de diciembre que se quedan sin respuesta",
-   "corto": "Mensajes sin respuesta",
-   "fecha": "2026-12-04",
+   "nombre": "Sabías que… el décimo y tu WhatsApp",
+   "corto": "Sabías que: el décimo",
+   "fecha": "2026-12-09",
    "hora": "19:00",
    "formato": "Estático",
-   "tipo": "Post estático",
+   "tipo": "Post estático · meme de dos paneles",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-problema",
    "calendario": "Estático",
-   "caption": "En diciembre te escriben más: citas para antes de Navidad, horarios, «¿atienden el 24?». Y quien atiende el negocio está con las manos ocupadas. ¿Te suena? Cuéntanos en comentarios qué es lo que más te preguntan por WhatsApp. 🦎",
-   "hashtags": "#NegociosEcuador #EmprendedoresEcuador #WhatsAppBusiness #AtencionAlCliente",
-   "cta": "Agenda tu demo gratis por WhatsApp (link en bio)",
+   "caption": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre. Traducción: tus clientes ya tienen plata y están escribiendo para agendar antes de Navidad. Mientras tanto, tu WhatsApp… 🦎☀️ Etiqueta a quien deja el WhatsApp «para después».",
+   "hashtags": "#NegociosEcuador #DécimoTercerSueldo #HumorEcuador #EmprendedoresEcuador",
+   "cta": "Etiqueta a alguien y sígueme: Iguana contesta por ti (demo gratis en la bio)",
    "pauta": "$0 · orgánico",
-   "produccion": "Una imagen en Canva con chats simulados (datos ficticios), sin grabación",
+   "produccion": "Una imagen en Canva en formato meme de dos paneles + foto de iguana con licencia libre (sin grabación)",
    "guion": {
-    "nota": "Una sola imagen, fondo blanco hueso, texto gris carbón y la palabra clave en verde lima. Los tres mensajes van como burbujas de chat apiladas. Handle @iguana.ec abajo y centrado.",
+    "nota": "Formato meme «expectativa vs. realidad». Fondo blanco hueso, texto gris carbón y la palabra clave en verde lima. La foto de la iguana debe tener licencia libre. Dato: en Ecuador el décimo tercer sueldo se paga hasta el 24 de diciembre.",
     "filas": [
      {
       "tag": "Título (arriba)",
-      "pantalla": "En diciembre te escriben más. ¿Quién contesta?"
+      "pantalla": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre"
      },
      {
-      "tag": "Burbuja 1 · barbería",
-      "pantalla": "«¿Tienen cupo antes de Navidad?»"
+      "tag": "Panel 1 · meme",
+      "pantalla": "Tus clientes con el décimo en la mano:",
+      "accion": "Persona feliz con el celular; burbujas «¿Tienen cupo para hoy?» y «¿Hasta qué hora atienden?»"
      },
      {
-      "tag": "Burbuja 2 · veterinaria",
-      "pantalla": "«¿Atienden el 24?»"
+      "tag": "Panel 2 · meme",
+      "pantalla": "Tu WhatsApp a esa hora:",
+      "accion": "Una iguana tomando sol en una roca con cara de «ya contesto»; mensaje con el visto azul y sin respuesta."
      },
      {
-      "tag": "Burbuja 3 · consultorio",
-      "pantalla": "«¿Me das cita para hoy?»"
-     },
-     {
-      "tag": "Frase de cierre",
-      "pantalla": "El que contesta primero se queda con la cita."
-     },
-     {
-      "tag": "Botón",
-      "pantalla": "Agenda tu demo gratis"
+      "tag": "Pie",
+      "pantalla": "Iguana contesta por ti · @iguana.ec"
      }
     ]
    }
