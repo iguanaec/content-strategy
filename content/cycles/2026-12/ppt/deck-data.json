@@ -99,43 +99,41 @@
  "piezas": [
   {
    "n": 1,
-   "nombre": "Sabías que… el décimo y tu WhatsApp",
+   "nombre": "Sabías que: el décimo tercer sueldo",
    "corto": "Sabías que: el décimo",
    "fecha": "2026-12-09",
    "hora": "19:00",
    "formato": "Estático",
-   "tipo": "Post estático · meme de dos paneles",
+   "tipo": "Post estático · dato curioso",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-problema",
    "calendario": "Estático",
-   "caption": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre. Traducción: tus clientes ya tienen plata y están escribiendo para agendar antes de Navidad. Mientras tanto, tu WhatsApp… 🦎☀️ Etiqueta a quien deja el WhatsApp «para después».",
-   "hashtags": "#NegociosEcuador #DécimoTercerSueldo #HumorEcuador #EmprendedoresEcuador",
-   "cta": "Etiqueta a alguien y sígueme: Iguana contesta por ti (demo gratis en la bio)",
+   "caption": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre. Tus clientes ya tienen con qué agendar y están escribiendo 🦎",
+   "hashtags": "#NegociosEcuador #DécimoTercerSueldo #EmprendedoresEcuador",
+   "cta": "Sígueme: Iguana contesta por ti (demo gratis en la bio)",
    "pauta": "$0 · orgánico",
-   "produccion": "Una imagen en Canva en formato meme de dos paneles + foto de iguana con licencia libre (sin grabación)",
+   "produccion": "Mismo post ya diseñado (foto de la mano con el celular y la lista de chats): solo cambian el titular y la línea de abajo",
    "guion": {
-    "nota": "Formato meme «expectativa vs. realidad». Fondo blanco hueso, texto gris carbón y la palabra clave en verde lima. La foto de la iguana debe tener licencia libre. Dato: en Ecuador el décimo tercer sueldo se paga hasta el 24 de diciembre.",
+    "nota": "Formato del post diseñado: foto oscura, titular arriba en dos líneas con la palabra clave resaltada en verde lima, celular con chats al centro y una línea corta abajo. Dato: en el sector privado el décimo tercer sueldo se paga hasta el 24 de diciembre (Código de Trabajo).",
     "filas": [
      {
-      "tag": "Título (arriba)",
-      "pantalla": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre"
+      "tag": "Titular · línea 1",
+      "pantalla": "Sabías que el décimo tercer sueldo"
      },
      {
-      "tag": "Panel 1 · meme",
-      "pantalla": "Tus clientes con el décimo en la mano:",
-      "accion": "Persona feliz con el celular; burbujas «¿Tienen cupo para hoy?» y «¿Hasta qué hora atienden?»"
+      "tag": "Titular · línea 2 (resaltado en lima)",
+      "pantalla": "se paga hasta el 24 de diciembre"
      },
      {
-      "tag": "Panel 2 · meme",
-      "pantalla": "Tu WhatsApp a esa hora:",
-      "accion": "Una iguana tomando sol en una roca con cara de «ya contesto»; mensaje con el visto azul y sin respuesta."
+      "tag": "Imagen central",
+      "accion": "La misma foto de la mano con el celular y la lista de chats (cita el 24, fiestas de diciembre)."
      },
      {
-      "tag": "Pie",
-      "pantalla": "Iguana contesta por ti · @iguana.ec"
+      "tag": "Línea de abajo",
+      "pantalla": "Tus clientes ya están escribiendo."
      }
     ]
    }
