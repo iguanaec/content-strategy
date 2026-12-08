@@ -99,41 +99,42 @@
  "piezas": [
   {
    "n": 1,
-   "nombre": "Sabías que: 5 horas a la semana son 260 al año",
-   "corto": "Sabías que: las horas",
-   "fecha": "2026-12-09",
-   "hora": "19:00",
+   "nombre": "¿Diciembre agenda apretada? ¿Quién contesta?",
+   "corto": "Mensajes sin respuesta",
+   "fecha": "2026-12-08",
+   "hora": "publicado",
    "formato": "Estático",
-   "tipo": "Post estático · dato curioso",
+   "tipo": "Post estático",
    "canales": [
     "FB",
     "IG"
    ],
    "etapa": "awareness-problema",
    "calendario": "Estático",
-   "caption": "Sabías que 5 horas a la semana son 260 horas al año: más de 32 jornadas completas de trabajo. Imagina cuánto se va en contestar lo mismo una y otra vez 🦎 Ese tiempo puede volver a ser tuyo.",
-   "hashtags": "#NegociosEcuador #EmprendedoresEcuador #TiempoLibre #WhatsAppBusiness",
-   "cta": "Sígueme: Iguana contesta por ti (demo gratis en la bio)",
+   "caption": "En diciembre te escriben más: citas para antes de Navidad, horarios, «¿atienden el 24?». Y quien atiende el negocio está con las manos ocupadas. ¿Te suena? Cuéntanos en comentarios qué es lo que más te preguntan por WhatsApp. 🦎",
+   "hashtags": "#NegociosEcuador #EmprendedoresEcuador #WhatsAppBusiness #AtencionAlCliente",
+   "cta": "Agenda tu demo gratis por WhatsApp (link en bio)",
    "pauta": "$0 · orgánico",
-   "produccion": "Mismo post ya diseñado (foto de la mano con el celular y la lista de chats): solo cambian el titular y la línea de abajo",
+   "produccion": "Imagen con la mano y el celular, y chats simulados (datos ficticios), sin grabación",
    "guion": {
-    "nota": "Formato del post diseñado: foto oscura, titular arriba en dos líneas con la palabra clave resaltada en verde lima, celular con chats al centro y una línea corta abajo. Cuenta interna: 5 h × 52 semanas = 260 h; 260 ÷ 8 = 32,5 jornadas de 8 horas. Contexto interno (no va en pantalla): según el informe Pulso Pymes LATAM 2026 de Alegra, el 44 % de las pymes mexicanas dedica de 5 a 10 horas semanales a tareas administrativas repetitivas; es un estudio de México y de una empresa de software, por eso aquí se usa solo la cuenta.",
+    "titulo": "POST PUBLICADO",
+    "nota": "Foto oscura, titular arriba en dos líneas con «contesta» resaltado en verde lima, celular con chats al centro y una línea corta abajo.",
     "filas": [
      {
       "tag": "Titular · línea 1",
-      "pantalla": "Sabías que 5 horas a la semana"
+      "pantalla": "¿Diciembre agenda apretada?"
      },
      {
       "tag": "Titular · línea 2 (resaltado en lima)",
-      "pantalla": "son 260 horas al año"
+      "pantalla": "¿Quién contesta?"
      },
      {
       "tag": "Imagen central",
-      "accion": "La misma foto de la mano con el celular y la lista de chats."
+      "accion": "Mano con el celular y la lista de chats de WhatsApp."
      },
      {
       "tag": "Línea de abajo",
-      "pantalla": "Más de 32 jornadas de trabajo, contestando lo mismo."
+      "pantalla": "Que tu negocio no te quite tiempo para disfrutar."
      }
     ]
    }
