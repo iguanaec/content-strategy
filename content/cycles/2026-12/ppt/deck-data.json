@@ -99,8 +99,8 @@
  "piezas": [
   {
    "n": 1,
-   "nombre": "Sabías que: el décimo tercer sueldo",
-   "corto": "Sabías que: el décimo",
+   "nombre": "Sabías que: 5 horas a la semana son 260 al año",
+   "corto": "Sabías que: las horas",
    "fecha": "2026-12-09",
    "hora": "19:00",
    "formato": "Estático",
@@ -111,29 +111,29 @@
    ],
    "etapa": "awareness-problema",
    "calendario": "Estático",
-   "caption": "Sabías que el décimo tercer sueldo se paga hasta el 24 de diciembre. Tus clientes ya tienen con qué agendar y están escribiendo 🦎",
-   "hashtags": "#NegociosEcuador #DécimoTercerSueldo #EmprendedoresEcuador",
+   "caption": "Sabías que 5 horas a la semana son 260 horas al año: más de 32 jornadas completas de trabajo. Imagina cuánto se va en contestar lo mismo una y otra vez 🦎 Ese tiempo puede volver a ser tuyo.",
+   "hashtags": "#NegociosEcuador #EmprendedoresEcuador #TiempoLibre #WhatsAppBusiness",
    "cta": "Sígueme: Iguana contesta por ti (demo gratis en la bio)",
    "pauta": "$0 · orgánico",
    "produccion": "Mismo post ya diseñado (foto de la mano con el celular y la lista de chats): solo cambian el titular y la línea de abajo",
    "guion": {
-    "nota": "Formato del post diseñado: foto oscura, titular arriba en dos líneas con la palabra clave resaltada en verde lima, celular con chats al centro y una línea corta abajo. Dato: en el sector privado el décimo tercer sueldo se paga hasta el 24 de diciembre (Código de Trabajo).",
+    "nota": "Formato del post diseñado: foto oscura, titular arriba en dos líneas con la palabra clave resaltada en verde lima, celular con chats al centro y una línea corta abajo. Cuenta interna: 5 h × 52 semanas = 260 h; 260 ÷ 8 = 32,5 jornadas de 8 horas. Contexto interno (no va en pantalla): según el informe Pulso Pymes LATAM 2026 de Alegra, el 44 % de las pymes mexicanas dedica de 5 a 10 horas semanales a tareas administrativas repetitivas; es un estudio de México y de una empresa de software, por eso aquí se usa solo la cuenta.",
     "filas": [
      {
       "tag": "Titular · línea 1",
-      "pantalla": "Sabías que el décimo tercer sueldo"
+      "pantalla": "Sabías que 5 horas a la semana"
      },
      {
       "tag": "Titular · línea 2 (resaltado en lima)",
-      "pantalla": "se paga hasta el 24 de diciembre"
+      "pantalla": "son 260 horas al año"
      },
      {
       "tag": "Imagen central",
-      "accion": "La misma foto de la mano con el celular y la lista de chats (cita el 24, fiestas de diciembre)."
+      "accion": "La misma foto de la mano con el celular y la lista de chats."
      },
      {
       "tag": "Línea de abajo",
-      "pantalla": "Tus clientes ya están escribiendo."
+      "pantalla": "Más de 32 jornadas de trabajo, contestando lo mismo."
      }
     ]
    }
