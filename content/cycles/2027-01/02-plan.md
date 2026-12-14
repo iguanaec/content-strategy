@@ -2,7 +2,7 @@
 
 Base: métricas del 14/dic (ver organic-metrics-log.md). Los reels alcanzan más gente nueva que las estáticas; el mejor fue dolor/identidad con CTA suave; cero guardados en todo lo publicado; los compartidos hay que pedirlos.
 
-Enfoque: Iguana = IA que resuelve lo repetitivo (no solo chatbot): "la IA puede hacer X; nosotros lo implementamos".
+Enfoque v2: dos líneas. A) asistente de WhatsApp para negocios pequeños (nombre por definir; sin facturación ni planes por ahora). B) consultoría: analizamos dónde pierdes tiempo y proponemos solución; no hace falta saber de tecnología. Ver copy-enero.md.
 
 Roles: Nico (marketing, mejor en cámara) = reels de identidad/dolor y preguntas; Gus (CEO) = credibilidad e implementación; Esteban (producto, edita/graba) = demo con pantalla y voz en off, poca cámara.
 
