@@ -69,7 +69,7 @@ Regla: una de cada tres piezas vende; las demás enseñan o sorprenden, con solo
 | 3 | Sáb 9/ene | Venta | Así responde Darwin a un cliente, en vivo (pedido: comenta DEMO) | Esteban, pantalla y voz |
 | 4 | Mar 12/ene | Útil | Tier list: IA gratis que sí sirven para tu negocio | Esteban, pantalla y voz |
 | 5 | Jue 14/ene | Útil | Carrusel: 5 prompts para copiar y pegar | Diseño |
-| 6 | Mar 19/ene | Entretenimiento | Batalla: 3 IA arman una página web para un negocio, ¿cuál gana? (alterno: un presupuesto o las cuentas) | Nico |
+| 6 | Mar 19/ene | Entretenimiento | Batalla: 3 IA arman las cuentas y el presupuesto de un negocio, ¿cuál gana? (definido con el equipo el 16/dic) | Nico |
 | 7 | Jue 21/ene | Venta | Le escribí a mi negocio a las 11 de la noche | Esteban, pantalla y voz |
 | 8 | Mié 27/ene | Venta · consultoría | 3 señales de que pierdes tiempo en tu negocio | Gus o diseño |
 | 9 | Jue 28/ene | Útil | Protección de Datos: 3 cosas que no le pegues a una IA | Nico |
