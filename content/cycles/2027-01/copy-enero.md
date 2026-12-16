@@ -77,3 +77,15 @@ Hashtags: #consultoria #iaparanegocios #pymes #ecuador #automatizacion
 [CTA] ¿Tienes otra duda? Escríbela en comentarios y la respondemos en el próximo video.
 Caption: 3 dudas sobre la IA en tu negocio, respondidas 🦎 ¿Cuál es la tuya?
 Hashtags: #iaparanegocios #pymes #ecuador #automatizacion #whatsappbusiness
+
+---
+
+# v5 · Cómo cuidamos la curva de retención
+Base: https://recursos.uricortina.com/curva (guía "Lee la gráfica de tu reel y arréglala", 3/dic/2026): la curva de Instagram solo tiene cinco formas (A se van ya, B falla el gancho, C bache en medio, D se van al final, E sana).
+Reglas aplicadas a los reels 2, 3, 5 y 6 (el guion minuto a minuto está en las láminas 14, 15, 17 y 18 del Canva):
+- Algo pasando en el fotograma 0.
+- Texto en pantalla de 8 palabras o menos, que se entienda sin sonido.
+- Un cambio de plano o de imagen justo antes del posible bache.
+- El pedido (CTA) antes del cierre, y un cierre de 4 s o menos.
+Medición: 7 días después de publicar, captura de la curva de cada reel + guion con tiempos, y el prompt de 6 pasos de la guía. Comparar 3 o 4 reels antes de cambiar nada.
+Primero: leer la curva de los reels de noviembre (10 y 27/nov) antes de grabar. La curva no sale por la API de Instagram: se hace a mano con la captura.
