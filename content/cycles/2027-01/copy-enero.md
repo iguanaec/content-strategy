@@ -2,15 +2,20 @@
 
 Las piezas 4 a 9 se escriben cuando se aprueben estas tres (ver `plan-v2-contenido-variado.md`).
 
-## Mar 5/ene · Carrusel de 5 láminas · Dato curioso
-**Lámina 1:** En los años 60, una secretaria del MIT le pidió a su jefe que saliera del cuarto. Quería hablar a solas… con un programa.
-**Lámina 2:** Se llamaba ELIZA. Lo creó Joseph Weizenbaum, en el MIT, entre 1964 y 1966. Se considera el primer chatbot.
-**Lámina 3:** No entendía nada. Buscaba palabras clave y te devolvía tu frase como pregunta. Tú: «Estoy triste». ELIZA: «¿Por qué estás triste?»
-**Lámina 4:** Aun así, la gente le contaba sus problemas. Años después, su creador escribió un libro advirtiendo que no confiemos tanto en las máquinas.
-**Lámina 5:** 60 años después, hablamos con IA todos los días. Mándaselo a alguien que le dice «gracias» a ChatGPT.
+## Mar 5/ene · Reel ≈ 37 s · Pantalla dividida (arriba Nico, abajo animación) · ELIZA
+Texto en pantalla y voz, en orden:
+1. **0-3 s · Hook.** Voz: «En los años 60, una secretaria le pidió a su jefe que saliera del cuarto, para hablar a solas con un programa.» Pantalla: Quiso hablar a solas con un programa. Abajo: terminal retro, el cursor escribe «ELIZA>».
+2. **3-7 s · Super hook.** Voz: «Se llamaba ELIZA, creada en el MIT. Se considera el primer chatbot de la historia.» Pantalla: ELIZA · MIT · años 60.
+3. **7-10 s · Open loop.** Voz: «Y lo que pasó después inquietó a su propio creador.» Pantalla: Lo que pasó lo inquietó.
+4. **10-16 s · Body 1.** Voz: «ELIZA no entendía nada: buscaba palabras clave y te devolvía tu frase como pregunta.» Pantalla: Palabras clave → pregunta. Abajo: «Estoy triste» → «¿Por qué estás triste?».
+5. **16-19 s · Re-hook 1.** Voz: «Pero mira lo que hacía la gente.» Pantalla: Mira lo que hacía la gente.
+6. **19-25 s · Body 2.** Voz: «Le contaban sus problemas, como a un psicólogo. Su creador, Joseph Weizenbaum, no lo podía creer.» Pantalla: Le contaban sus problemas.
+7. **25-28 s · Re-hook 2.** Voz: «Y eso fue lo que lo asustó.» Pantalla: Eso lo asustó.
+8. **28-33 s · Body 3.** Voz: «Años después escribió un libro advirtiendo que no confiemos tanto en las máquinas. Hoy le decimos «gracias» a ChatGPT.» Pantalla: ¿Tú le dices gracias a ChatGPT?
+9. **33-37 s · CTA.** Voz: «Mándaselo a alguien que le dice «gracias» a ChatGPT.» Pantalla: Mándaselo a alguien que… Cierre de 3 s con logo y @iguana.ec.
 
 **Caption**
-En los años 60 una secretaria del MIT pidió quedarse a solas con un programa. Se llamaba ELIZA y no entendía nada, pero la gente le creía 🤯 Lo contó su propio creador. ¿Tú le dices «gracias» a ChatGPT? Cuéntame 👇
+En los años 60 una secretaria pidió quedarse a solas con un programa. Se llamaba ELIZA y no entendía nada, pero la gente le creía 🤯 ¿Tú le dices «gracias» a ChatGPT? Cuéntame 👇
 #inteligenciaartificial #chatgpt #datoscuriosos #tecnologia #historia
 
 ## Jue 7/ene · Reel ≈ 36 s · Nico a cámara + pantalla · «El papel»

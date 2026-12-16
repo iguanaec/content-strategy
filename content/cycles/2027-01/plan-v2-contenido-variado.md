@@ -64,12 +64,12 @@ Regla: una de cada tres piezas vende; las demás enseñan o sorprenden, con solo
 
 | # | Fecha | Tipo | Pieza | Quién |
 |---|---|---|---|---|
-| 1 | Mar 5/ene | Curiosidad | ELIZA, el primer chatbot (carrusel de 5 láminas) | Diseño (Esteban) |
+| 1 | Mar 5/ene | Curiosidad | ELIZA, el primer chatbot (reel con pantalla dividida: arriba Nico, abajo animación) | Nico + animación (Esteban) |
 | 2 | Jue 7/ene | Útil · truco | El papel: de cuaderno a tabla con IA (pedido: comenta PAPEL, se envía el Kit PAPEL) | Nico |
 | 3 | Sáb 9/ene | Venta | Así responde Darwin a un cliente, en vivo (pedido: comenta DEMO) | Esteban, pantalla y voz |
 | 4 | Mar 12/ene | Útil | Tier list: IA gratis que sí sirven para tu negocio | Esteban, pantalla y voz |
 | 5 | Jue 14/ene | Útil | Carrusel: 5 prompts para copiar y pegar | Diseño |
-| 6 | Mar 19/ene | Entretenimiento | Batalla: 3 IA, el mismo cliente, ¿cuál gana? | Nico |
+| 6 | Mar 19/ene | Entretenimiento | Batalla: 3 IA arman una página web para un negocio, ¿cuál gana? (alterno: un presupuesto o las cuentas) | Nico |
 | 7 | Jue 21/ene | Venta | Le escribí a mi negocio a las 11 de la noche | Esteban, pantalla y voz |
 | 8 | Mié 27/ene | Venta · consultoría | 3 señales de que pierdes tiempo en tu negocio | Gus o diseño |
 | 9 | Jue 28/ene | Útil | Protección de Datos: 3 cosas que no le pegues a una IA | Nico |
@@ -78,3 +78,5 @@ Guiones listos: 1, 2 y 3 (`copy-enero.md`). Láminas en Canva: portada, calendar
 
 Pendientes de verificar antes de publicar: anécdota de la secretaria y fechas de ELIZA (Weizenbaum, libro de 1976); que Darwin sepa mover turnos (pieza 3: si no, cambiar la 3ª pregunta); que ChatGPT/Gemini gratis acepten foto el día de grabar (pieza 2); medir los «10 segundos» de la pieza 2.
 Para la pieza 2 hay que preparar el Kit PAPEL (3 mensajes, en `copy-enero.md`) y quién responde los mensajes directos.
+
+Ajuste posterior (16/dic): una sola lámina por pieza en Canva; lo de cómo se mide va en una lámina aparte (Cómo medimos enero).
