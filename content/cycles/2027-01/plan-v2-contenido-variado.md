@@ -1,6 +1,8 @@
 # Enero 2027 · Plan v2: contenido variado, informativo y compartible
 
-Cambio de enfoque: la cuenta deja de ser solo "chatbot que agenda" o "consultora que vende". Se vuelve una cuenta de IA y tecnología con datos curiosos, fechas importantes y herramientas útiles, y la marca aparece como quien lo cuenta. Producto: 1 de 9 piezas. Ver plan anterior solo como fuente de datos.
+Cambio de enfoque: la cuenta deja de ser solo "chatbot que agenda" o "consultora que vende". Se vuelve una cuenta de IA y tecnología con datos curiosos, fechas importantes y herramientas útiles, y la marca aparece como quien lo cuenta. Ver plan anterior solo como fuente de datos.
+
+**Ajuste (16/dic): el contenido sigue siendo de Iguana.** La primera versión dejó el producto en 1 de 9 piezas, demasiado poco. Regla nueva: Iguana aparece en las 9 piezas, con tres intensidades (ver sección "Hilo Iguana"). El tema entretiene o enseña; el puente a Iguana es corto y sale del propio tema, nunca un anuncio pegado.
 
 ## Series
 1. **Sabías que** (estático o carrusel): un dato curioso verificado; pedido a la mitad o al final: "mándaselo a alguien que...". Compartible.
@@ -22,6 +24,26 @@ Cambio de enfoque: la cuenta deja de ser solo "chatbot que agenda" o "consultora
 | 8 | Mié 27/ene | Sabías que / noticiero | Hace un año una IA china borró cerca de 600 mil millones de dólares de Nvidia en un día (DeepSeek, 27/ene/2025) | Diseño | estático |
 | 9 | Jue 28/ene | Noticiero / utilidad | Día de la Protección de Datos: 3 cosas que no debes pegarle a una IA | Nico | reel |
 Opcionales si hay tiempo: Mar 26/ene "Hoy en la historia: el anuncio de 1984 y la Macintosh" (Nico); Gus: una predicción de IA para 2027.
+
+## Hilo Iguana (cómo aparece la marca en cada pieza)
+Tres intensidades:
+- **Nivel 1, firma (las 9 piezas):** las series llevan el nombre de la marca (Noticiero Iguana, Sabías que · Iguana, Tier list Iguana), logo y @iguana.ec en el cierre.
+- **Nivel 2, puente (6 piezas):** una frase de 3-5 s que conecta el tema con lo que hacemos, al final o a la mitad. Sin pedido de compra. Ejemplo: "Eliza solo repetía tus frases. Hoy un asistente en WhatsApp contesta y agenda por tu negocio."
+- **Nivel 3, producto (3 piezas):** Darwin aparece en pantalla haciendo algo real. Una de ellas lleva el pedido DEMO.
+
+| # | Pieza | Nivel | Dónde entra Iguana |
+|---|---|---|---|
+| 1 | ELIZA | 2 | Última lámina: "ELIZA solo repetía tus frases. Hoy un asistente en WhatsApp responde y agenda por tu negocio. Iguana." |
+| 2 | CES 2027 | 2 | De las 3 cosas de IA, una se elige por servir a un negocio pequeño; cierre del noticiero: "Lo que esto significa para tu negocio" y el @ |
+| 3 | iPhone 20 años | 2 | Final: "Hace 20 años el celular era para llamar. Hoy tu negocio vive en WhatsApp." y un cuadro de Iguana, sin pedido |
+| 4 | Tier list | 3 | Categoría "atender clientes por WhatsApp": probamos Darwin con la misma prueba que a los demás y mostramos dónde falla. Pedido a la mitad: comenta TIER |
+| 5 | 4 hitos de la IA | 2 | Lámina final: "El siguiente hito lo usa tu negocio: asistente en WhatsApp que responde y agenda." |
+| 6 | Prompt battle | 3 | El encargo de la batalla es "atiende a un cliente que escribe a las 11 de la noche"; Darwin compite como cuarto participante |
+| 7 | Experimento 11 pm | 3 | Producto completo, con pedido DEMO a la mitad |
+| 8 | DeepSeek / Nvidia | 2 | Cierre: "Las herramientas de IA cambian cada mes. En Iguana analizamos dónde pierdes tiempo y te decimos cuál usar; no hace falta saber de tecnología." (línea de consultoría) |
+| 9 | Protección de datos | 2 | Cierre: cómo cuida los datos el asistente (confirmar con el equipo qué guarda y qué no antes de escribirlo) |
+
+Con esto: las 9 piezas muestran la marca, 3 muestran el producto y el resto educa. El chatbot (A) es lo que se empuja a negocios pequeños; la consultoría (B) aparece solo en la pieza 8 como puente.
 
 ## CTA y pauta (no todo lleva pedido de venta)
 Pedido por pieza: 1 compartir · 2 sin pedido, pregunta final · 3 sin pedido · 4 a la mitad: comenta TIER y te mando la lista · 5 guardar · 6 sin pedido, pregunta final · 7 comenta DEMO (único de producto) · 8 compartir · 9 guardar (a la mitad).
