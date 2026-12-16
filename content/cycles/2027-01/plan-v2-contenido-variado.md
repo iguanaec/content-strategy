@@ -80,3 +80,5 @@ Pendientes de verificar antes de publicar: anécdota de la secretaria y fechas d
 Para la pieza 2 hay que preparar el Kit PAPEL (3 mensajes, en `copy-enero.md`) y quién responde los mensajes directos.
 
 Ajuste posterior (16/dic): una sola lámina por pieza en Canva; lo de cómo se mide va en una lámina aparte (Cómo medimos enero).
+
+Guiones listos: las 9 piezas (`copy-enero.md`). Tentativos hasta probar y grabar: el ranking de la tier list (pieza 4: probar las IA el 10 y 11/ene) y los resultados de cada IA en la batalla (pieza 6; la respuesta correcta es $1,40). En Canva: portada, calendario, 9 piezas (una lámina cada una), estrategia y cómo medimos.
