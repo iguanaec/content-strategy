@@ -1,91 +1,55 @@
-# Copy enero 2027 (v4)
+# Iguana — Copy de enero (guiones listos: piezas 1, 2 y 3)
 
-Método de apoyo: https://guion-retencion-web.vercel.app (hook, super hook, open loop, bodies, re-hooks, un solo CTA). Se usa en los reels; el post y el carrusel tienen su propia lógica.
-Hoy el asistente de WhatsApp solo **responde al instante y agenda**. No se habla de facturación ni del SRI. Sin precios, sin casos de clientes (no hay), sin jerga técnica.
-Los textos marcados "(tentativo)" son propuestas para ajustar con datos reales del equipo. Cara de marca: Nico. Nombre del asistente en prueba: Darwin (solo texto en pantalla).
+Las piezas 4 a 9 se escriben cuando se aprueben estas tres (ver `plan-v2-contenido-variado.md`).
 
-## 1 · Mar 5/ene · Post (B)
-Titular: Una semana. Una raya cada vez que contestas lo mismo.
-Secundario: El domingo cuenta las rayas. Ese número es lo primero que hay que resolver.
-Caption: Anota una raya cada vez que repitas la misma respuesta: horarios, precios, ubicación. El domingo súmalas y cuéntanos tu número en comentarios 🦎
-Hashtags: #pymes #ecuador #productividad #negocios #ia
-Otros hooks: "¿Cuántas veces al día contestas lo mismo?" / "Tu semana tiene un número escondido."
+## Mar 5/ene · Carrusel de 5 láminas · Dato curioso
+**Lámina 1:** En los años 60, una secretaria del MIT le pidió a su jefe que saliera del cuarto. Quería hablar a solas… con un programa.
+**Lámina 2:** Se llamaba ELIZA. Lo creó Joseph Weizenbaum, en el MIT, entre 1964 y 1966. Se considera el primer chatbot.
+**Lámina 3:** No entendía nada. Buscaba palabras clave y te devolvía tu frase como pregunta. Tú: «Estoy triste». ELIZA: «¿Por qué estás triste?»
+**Lámina 4:** Aun así, la gente le contaba sus problemas. Años después, su creador escribió un libro advirtiendo que no confiemos tanto en las máquinas.
+**Lámina 5:** 60 años después, hablamos con IA todos los días. Mándaselo a alguien que le dice «gracias» a ChatGPT.
 
-## 2 · Jue 7/ene · Reel Nico (A) ≈ 30 s — grabar con Nico
-[HOOK] Si tu cliente te escribe a las 11 de la noche, ¿quién le contesta?
-[SUPER HOOK] Una investigación de Harvard Business Review lo resume así: la mayoría de las empresas no responde lo bastante rápido. (Fuente: "The Short Life of Online Sales Leads", HBR 2011, resumen verificado; sin cifras.)
-[OPEN LOOP] Un asistente de WhatsApp hace dos cosas. La segunda es la que te quita el cuaderno.
-[BODY 1] Una: responde al instante. Horarios, ubicación, servicios. A cualquier hora.
-[RE-HOOK 1] Pero responder no basta.
-[BODY 2] Dos: agenda. El cliente elige su hora y la cita queda anotada. Sin cuaderno.
-[RE-HOOK 2] Y todo pasa mientras tú atiendes a otra persona.
-[BODY 3] Tu cliente recibe respuesta en segundos y tú sigues con lo que tienes enfrente.
-[CTA] Si quieres verlo en tu negocio, comenta DEMO.
-Otros hooks: "Tu cliente no se fue por caro. Se fue porque le contestaste tarde." / "Tu WhatsApp trabaja más horas que tú."
-Caption: ¿Quién le contesta a tu cliente a las 11 de la noche? 🦎 Comenta DEMO y te escribimos.
-Hashtags: #whatsappbusiness #asistente #pymes #ecuador #ia
+**Caption**
+En los años 60 una secretaria del MIT pidió quedarse a solas con un programa. Se llamaba ELIZA y no entendía nada, pero la gente le creía 🤯 Lo contó su propio creador. ¿Tú le dices «gracias» a ChatGPT? Cuéntame 👇
+#inteligenciaartificial #chatgpt #datoscuriosos #tecnologia #historia
 
-## 3 · Jue 14/ene · Reel Esteban (A), pantalla + voz en off ≈ 35 s
-[HOOK] Le escribí a mi propio negocio a las 11 de la noche. Mira cuánto tardó.
-[SUPER HOOK] {{N}} segundos, medidos con cronómetro, sin que nadie tocara nada. (Tentativo si no se mide: "En segundos, sin que nadie lo tocara.")
-[OPEN LOOP] Te enseño la conversación completa, y qué pasa cuando le pregunto algo que no sabe.
-[BODY 1] Primero, una pregunta simple: "¿Hasta qué hora atienden?" [pantalla: pregunta y respuesta]
-[RE-HOOK 1] Eso es fácil. Probemos algo más difícil.
-[BODY 2] Le pido una cita para el jueves a las 4. [pantalla: cita agendada]
-[RE-HOOK 2] ¿Y si pregunto algo que no sabe?
-[BODY 3] (tentativo, confirmar qué hace de verdad) Si no sabe, no inventa: te avisa para que contestes tú. Cierra el open loop.
-[CTA] Si quieres probarlo en tu negocio, comenta DEMO.
-Otros hooks: "Esto es lo que ve tu cliente cuando le escribes a un negocio con asistente." / "Esta es la conversación completa, sin cortes."
-Caption: Probé mi propio asistente a las 11 de la noche. Esto fue lo que pasó 🦎 ¿Qué le preguntarías tú?
-Hashtags: #whatsappbusiness #automatizacion #pymes #ecuador #ia
-Pendiente: grabación real de pantalla.
+## Jue 7/ene · Reel ≈ 36 s · Nico a cámara + pantalla · «El papel»
+Texto en pantalla y voz, en orden:
+1. **0-3 s · Hook.** Voz: «Con este papel te voy a enseñar a ser más productivo.» Pantalla: Con este papel serás más productivo.
+2. **3-7 s · Super hook.** Voz: «Esta hoja tiene las ventas de la semana, escritas a mano. En diez segundos la vuelvo tabla, con totales.» Pantalla: De cuaderno a tabla en 10 s.
+3. **7-10 s · Open loop.** Voz: «Y no es magia: es un mensaje que puedes copiar. Al final te digo cómo conseguirlo.» Pantalla: El mensaje, al final.
+4. **10-15 s · Body 1.** Voz: «Primero, le tomo una foto a la hoja con la IA que ya tengas: ChatGPT o Gemini, gratis.» Pantalla: 1. Foto a tu cuaderno.
+5. **15-18 s · Re-hook 1.** Voz: «Ahora viene la parte que parece magia.» Pantalla: Abracadabra.
+6. **18-23 s · Body 2.** Voz: «Le escribo esto: «Pásalo a una tabla, dime cuánto suma cada cliente y dame la fórmula de Excel».» Pantalla: 2. Pega este mensaje.
+7. **23-26 s · Re-hook 2.** Voz: «Y la próxima vez que tu vecino te diga «ya te pagué», lo revisas en dos segundos.» Pantalla: ¿Ya te pagó? Míralo aquí.
+8. **26-29 s · Body 3.** Voz: «Mira: total por cliente y la fórmula lista para pegar en Excel.» Pantalla: Total por cliente + fórmula.
+9. **29-33 s · CTA.** Voz: «Comenta PAPEL y te mando el mensaje exacto, más dos para fórmulas.» Pantalla: Comenta PAPEL.
+10. **33-36 s · Cierre (sin voz).** Pantalla: Lo básico, gratis. Lo automático: Iguana.
 
-## 4 · Mar 19/ene · Carrusel (B) — para guardar
-1 Portada: Así empiezan las empresas de automatización: no programan, miden. Haz tu auditoría de tiempo.
-2 Paso 1, mapear: anota lo que repites cada día, cada semana y cada mes.
-3 Paso 2, medir: ¿cuántos minutos toma y cuántas veces se repite?
-4 La cuenta (ejemplo): 10 min × 3 veces al día × 22 días = 660 min = 11 horas al mes.
-5 Paso 3, elegir: marca la tarea que más horas te quita. Esa va primero.
-6 ¿Quieres que la analicemos contigo? Comenta AUDITORÍA.
-Caption: Así empieza cualquier proyecto de automatización: mapear y medir, antes de construir nada. La cuenta del slide 4 es un ejemplo; haz la tuya hoy 🦎 Comenta AUDITORÍA.
-Hashtags: #productividad #pymes #ecuador #automatizacion #consultoria
-Otros hooks: "Si no sabes cuánto tiempo pierdes, no lo puedes arreglar." / "Tu auditoría de tiempo en 10 minutos."
+Hook alterno: «Tu vecino ya te pagó y tu cuaderno se perdió.»
 
-## 5 · Jue 21/ene · Reel Gus (B) ≈ 35 s
-[HOOK] No necesitas saber de IA para usar IA en tu negocio.
-[SUPER HOOK] (tentativo) Las empresas de automatización no empiezan programando. Empiezan midiendo.
-[OPEN LOOP] Nosotros hacemos lo mismo, en tres pasos. El segundo es el que casi nadie hace.
-[BODY 1] Uno: mapeamos. Nos cuentas qué haces cada día, cada semana y cada mes, paso por paso.
-[RE-HOOK 1] Seguro estás pensando: "yo no entiendo de tecnología".
-[BODY 2] No hace falta. Dos: medimos cuánto tarda cada paso y cuántas veces se repite. Ahí aparece lo que de verdad te quita el tiempo.
-[RE-HOOK 2] Y el tercero es el que de verdad importa.
-[BODY 3] Tres: te decimos qué se puede resolver con IA y qué no. Si no vale la pena, te lo decimos.
-[CTA] Comenta TAREA y cuéntanos cuál te quita más tiempo.
-Otros hooks: "Tu negocio no necesita más herramientas. Necesita que alguien encuentre dónde se te va el tiempo." / "Antes de construir nada, hacemos una sola pregunta."
-Caption: Tú nos cuentas qué te quita tiempo, nosotros lo medimos y te decimos qué se puede resolver 🦎 Comenta TAREA.
-Hashtags: #consultoria #iaparanegocios #pymes #ecuador #automatizacion
+**Caption**
+Con una hoja de tu cuaderno y un mensaje, la IA te la vuelve tabla con totales 🦎 Comenta PAPEL y te mando el mensaje exacto, más dos para fórmulas de Excel.
+#iaparanegocios #excel #productividad #emprendedoresecuador #pymes
 
-## 6 · Jue 28/ene · Reel Nico + Esteban fuera de cámara (A y B) ≈ 30 s
-[HOOK] Tres cosas que crees de la IA en tu negocio y no son verdad.
-[SUPER HOOK] (tentativo, confirmar con preguntas reales) Son las tres que más escuchamos cuando hablamos con dueños de negocios.
-[OPEN LOOP] Te las respondo en 30 segundos. La última es la más práctica.
-[BODY 1] Esteban: ¿Tengo que saber de tecnología? Nico: No. Tú nos cuentas qué te quita tiempo y nosotros lo analizamos.
-[RE-HOOK 1] La siguiente es la que más miedo da.
-[BODY 2] Esteban: ¿Me va a reemplazar? Nico: Hace lo repetitivo, para que tú hagas lo que sí necesita a una persona.
-[RE-HOOK 2] Y esta es la más práctica.
-[BODY 3] Esteban: ¿Tengo que instalar algo nuevo? Nico: El asistente de WhatsApp, no: funciona en tu mismo WhatsApp.
-[CTA] ¿Tienes otra duda? Escríbela en comentarios y la respondemos en el próximo video.
-Caption: 3 dudas sobre la IA en tu negocio, respondidas 🦎 ¿Cuál es la tuya?
-Hashtags: #iaparanegocios #pymes #ecuador #automatizacion #whatsappbusiness
+**Kit PAPEL (se envía por mensaje directo a quien comente)**
+1. «Te paso la foto de una hoja de mi cuaderno de ventas. Pásala a una tabla con las columnas fecha, cliente, producto y valor. Si algo no se lee bien, márcalo en lugar de inventarlo.»
+2. «Con esa tabla, dime cuánto suma cada cliente y el total del día. Muéstralo en otra tabla.»
+3. «Quiero hacer esto en Excel o Google Sheets. Dame la fórmula exacta con mis columnas para sumar el valor por cliente y explícamela en una frase.»
 
----
+## Sáb 9/ene · Reel ≈ 36 s · Esteban en pantalla y voz · «Así responde Darwin»
+Texto en pantalla y voz, en orden:
+1. **0-3 s · Hook.** Voz: «¿Cansado de tantas IA y no sabes cómo carajo usarlas?» Pantalla: Tantas IA… ¿y cuál uso?
+2. **3-7 s · Super hook.** Voz: «Esta contesta a tus clientes por WhatsApp y les da turno, mientras tú trabajas.» Pantalla: Contesta y agenda por ti.
+3. **7-10 s · Open loop.** Voz: «Le hago tres preguntas de cliente. La tercera es la difícil.» Pantalla: 3 preguntas. La 3ª es difícil.
+4. **10-14 s · Body 1.** Voz: «Uno: «¿atienden hoy?». Responde en segundos, con tu horario.» Pantalla: 1. ¿Atienden hoy?
+5. **14-17 s · Re-hook 1.** Voz: «Fácil. Ahora una que sí pide agenda.» Pantalla: Ahora, un turno.
+6. **17-22 s · Body 2.** Voz: «Dos: «quiero turno mañana en la tarde». Te ofrece horarios libres y, cuando eliges, lo agenda.» Pantalla: 2. Pide turno: agendado.
+7. **22-25 s · Re-hook 2.** Voz: «Y la tercera, donde casi todos los asistentes se pierden.» Pantalla: La 3ª: donde se pierden.
+8. **25-29 s · Body 3.** Voz: «Tres: «pásamelo para el jueves». Y lo mueve.» Pantalla: 3. Cambia el turno.
+9. **29-33 s · CTA.** Voz: «¿Quieres probarla con tu negocio? Comenta DEMO y te mando el enlace.» Pantalla: Comenta DEMO.
+10. **33-36 s · Cierre (sin voz).** Pantalla: Iguana · Asistente para tu WhatsApp.
 
-# v5 · Cómo cuidamos la curva de retención
-Base: https://recursos.uricortina.com/curva (guía "Lee la gráfica de tu reel y arréglala", 3/dic/2026): la curva de Instagram solo tiene cinco formas (A se van ya, B falla el gancho, C bache en medio, D se van al final, E sana).
-Reglas aplicadas a los reels 2, 3, 5 y 6 (el guion minuto a minuto está en las láminas 14, 15, 17 y 18 del Canva):
-- Algo pasando en el fotograma 0.
-- Texto en pantalla de 8 palabras o menos, que se entienda sin sonido.
-- Un cambio de plano o de imagen justo antes del posible bache.
-- El pedido (CTA) antes del cierre, y un cierre de 4 s o menos.
-Medición: 7 días después de publicar, captura de la curva de cada reel + guion con tiempos, y el prompt de 6 pasos de la guía. Comparar 3 o 4 reels antes de cambiar nada.
-Primero: leer la curva de los reels de noviembre (10 y 27/nov) antes de grabar. La curva no sale por la API de Instagram: se hace a mano con la captura.
+**Caption**
+¿Tantas IA y no sabes cuál usar? Esta responde y agenda por tu WhatsApp aunque estés con las manos ocupadas 🦎 Comenta DEMO y te mandamos el enlace para probarla con tu negocio.
+#negociosecuador #whatsappbusiness #iaparanegocios #emprendedoresecuador

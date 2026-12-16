@@ -56,3 +56,25 @@ Algo pasando en el fotograma 0; texto en pantalla de 8 palabras o menos; un camb
 Verificado en búsqueda: CES 2027 es del 6 al 9 de enero en Las Vegas; el Día de la Protección de Datos es el 28/ene (Convenio 108 del Consejo de Europa, 1981); el 27/ene/2025 Nvidia tuvo un récord de pérdida de valor en un día tras DeepSeek R1 (entre 560 y 593 mil millones según la fuente: decir "cerca de 600 mil millones"); iPhone presentado el 9/ene/2007 (Apple, History.com).
 Por verificar antes de publicar: ELIZA (1966, MIT, Joseph Weizenbaum); fechas de Deep Blue (1997), AlphaGo (2016) y la velocidad de adopción de ChatGPT; la ley de protección de datos de Ecuador; el aniversario de la Macintosh (24/ene/1984).
 Los rankings de la tier list y las noticias del CES se completan con pruebas y noticias reales; no se escriben de antemano.
+
+---
+
+## Calendario vigente (ajuste del 16/dic; reemplaza las tablas de arriba)
+Regla: una de cada tres piezas vende; las demás enseñan o sorprenden, con solo logo y @. Sin puentes forzados a Iguana.
+
+| # | Fecha | Tipo | Pieza | Quién |
+|---|---|---|---|---|
+| 1 | Mar 5/ene | Curiosidad | ELIZA, el primer chatbot (carrusel de 5 láminas) | Diseño (Esteban) |
+| 2 | Jue 7/ene | Útil · truco | El papel: de cuaderno a tabla con IA (pedido: comenta PAPEL, se envía el Kit PAPEL) | Nico |
+| 3 | Sáb 9/ene | Venta | Así responde Darwin a un cliente, en vivo (pedido: comenta DEMO) | Esteban, pantalla y voz |
+| 4 | Mar 12/ene | Útil | Tier list: IA gratis que sí sirven para tu negocio | Esteban, pantalla y voz |
+| 5 | Jue 14/ene | Útil | Carrusel: 5 prompts para copiar y pegar | Diseño |
+| 6 | Mar 19/ene | Entretenimiento | Batalla: 3 IA, el mismo cliente, ¿cuál gana? | Nico |
+| 7 | Jue 21/ene | Venta | Le escribí a mi negocio a las 11 de la noche | Esteban, pantalla y voz |
+| 8 | Mié 27/ene | Venta · consultoría | 3 señales de que pierdes tiempo en tu negocio | Gus o diseño |
+| 9 | Jue 28/ene | Útil | Protección de Datos: 3 cosas que no le pegues a una IA | Nico |
+
+Guiones listos: 1, 2 y 3 (`copy-enero.md`). Láminas en Canva: portada, calendario, pieza 1, pieza 2 (guion en 2 láminas + producción), pieza 3 (igual) y estrategia.
+
+Pendientes de verificar antes de publicar: anécdota de la secretaria y fechas de ELIZA (Weizenbaum, libro de 1976); que Darwin sepa mover turnos (pieza 3: si no, cambiar la 3ª pregunta); que ChatGPT/Gemini gratis acepten foto el día de grabar (pieza 2); medir los «10 segundos» de la pieza 2.
+Para la pieza 2 hay que preparar el Kit PAPEL (3 mensajes, en `copy-enero.md`) y quién responde los mensajes directos.
